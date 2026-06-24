@@ -1,0 +1,131 @@
+## Strategic Framing
+
+Since the judge is Claude doing blind pairwise comparison, your fine-tune needs to win on **precision and verifiable reasoning**, not fluency — Claude-as-judge is very good at catching hallucinated numbers/citations and rewards traces that show *checkable* work. With only 2,000 rows, prioritize datasets that (a) have gold reasoning programs/derivations already annotated (so you're not synthesizing weak CoT yourself), and (b) hit failure modes where base Llama-3.3-70B / GPT-OSS-120B are documented to fail (multi-step arithmetic composition, cross-reference tracking, clause-vs-none discrimination).
+
+---
+
+## LEGAL TRACK (2,000 rows / 80 credits)
+
+### 1. `zenml/cuad-deepseek`
+**Why it beats baseline:** This is CUAD (Atticus Project, 510 EDGAR contracts, 41 clause types) enriched with model-generated *rationales* and — critically — it rebalances the brutal 1:9 positive:negative ratio to ~1:3 by including previously-unlabeled clauses tagged "NONE." Base Llama-3.3/GPT-OSS models are weak specifically at **discriminating near-miss clauses** (e.g., distinguishing a generic indemnification clause from a "Cap on Liability" clause) — the imbalanced original CUAD makes models lazy (always predict majority class). The rebalanced set forces real discrimination, and the baked-in rationales give you CoT for free.
+**Row plan:** Stratified-sample ~50 rows per clause category × 41 categories ≈ 2,050 → trim to 2,000, oversampling the "hard" categories (Non-Compete, Anti-Assignment, Cap-on-Liability, Uncapped Liability) where confusion is highest.
+**Prompt/Completion mapping:**
+```
+PROMPT: "You are reviewing a commercial contract clause for risk classification.
+CLAUSE: {clause_text}
+CONTEXT (150 chars before/after): {context}
+Classify this clause into one of 41 CUAD categories or NONE. Show your reasoning."
+
+COMPLETION:
+<reasoning>
+1. Identify operative language: {key phrase spotted}
+2. Compare against candidate categories: {category A} requires X, {category B} requires Y
+3. Elimination: rules out {category} because {distinguishing feature absent}
+4. Confirming feature: {clause_text} contains {feature} which is definitional for {label}
+</reasoning>
+<answer>{label}</answer>
+```
+
+### 2. `alex-apostolo/filtered-cuad` (6.38k rows total, filtered to 12 highest-value categories, post-2002 B2B contracts only)
+**Why it beats baseline:** This is a *curated* subset of CUAD already filtered for the categories lawyers actually flag in M&A/diligence review (governing law, indemnification, insurance, arbitration, etc.) — the exact "Contract Risk Auditing" framing you want. It's extractive QA format (span prediction), which forces the model to ground answers in exact contract text rather than paraphrase — a common baseline failure (models hallucinate clause language that "sounds right" but isn't in the document).
+**Row plan:** Use the full 1,936-row test split as your reasoning-trace-augmented train set (936 test + subsample 1,064 from train) — 2,000 rows total, since this is a filtered/small subset. You must synthesize CoT (it doesn't come pre-annotated like #1).
+**Prompt/Completion mapping:**
+```
+PROMPT: "Extract and assess risk for the clause matching: {category}
+CONTRACT EXCERPT: {context_window}
+Question: {category}-specific extraction question"
+
+COMPLETION:
+<reasoning>
+Step 1 - Locate: scanning excerpt for {category} markers (e.g. "governing law", "jurisdiction of")
+Step 2 - Extract: quote exact span "{span}"
+Step 3 - Risk flag: {why this language is standard/non-standard, e.g. "one-sided" or "missing carve-out"}
+</reasoning>
+<answer>{extracted_span}</answer>
+```
+
+### 3. `nguha/legalbench` — jurisdictional/compliance subsets
+**Why it beats baseline:** LegalBench is built from real attorney-constructed tasks (not scraped), and its jurisdiction/compliance subsets (e.g. `citation_prediction_classification`, `definition_extraction`, `international_citizenship_questions`, `contract_qa`) are specifically designed so that models must apply a **rule to a fact pattern** rather than retrieve text — this is the task type where general-purpose 70B/120B models score close to random on several subsets per the original LegalBench paper. This directly targets "Jurisdictional Compliance."
+**Row plan:** Pull 3–5 of the compliance/rule-application subsets (each is small, 90–500 rows) and combine to ~2,000 rows total for diversity across rule types.
+**Prompt/Completion mapping (IRAC-style, matches how legal reasoning benchmarks structure gold traces):**
+```
+PROMPT: "{task instruction from subset, e.g. 'Does this clause satisfy the requirement under [rule]?'}
+FACT PATTERN: {input_text}"
+
+COMPLETION:
+<reasoning>
+Issue: {what legal question is being asked}
+Rule: {the governing rule/definition being tested}
+Application: {map fact pattern elements to rule elements, element-by-element}
+Conclusion: {answer}
+</reasoning>
+<answer>{final_label}</answer>
+```
+
+---
+
+## FINANCE TRACK (2,000 rows / 80 credits)
+
+### 1. `ibm-research/finqa`
+**Why it beats baseline:** FinQA (8,281 QA pairs over S&P 500 earnings reports) comes with **gold-annotated reasoning *programs*** (executable operation sequences like `subtract(206588, 181001), divide(#0, 181001)`), not just final answers. The original paper explicitly showed pretrained LLMs "fall far short of expert humans" on this — and this gap persists in current open models because multi-hop table+text arithmetic composition (as opposed to single lookup) is still a documented weak point. This is the single best-evidenced "baseline fails here" dataset in finance.
+**Row plan:** Random-sample 2,000 from the ~6,251-row train split; weight toward examples with 3+ operation steps (harder) rather than 1-step lookups.
+**Prompt/Completion mapping (use the gold program to construct the reasoning trace):**
+```
+PROMPT: "Answer using the financial report below. Show your calculation.
+PRE-TEXT: {pre_text}
+TABLE: {table}
+POST-TEXT: {post_text}
+QUESTION: {question}"
+
+COMPLETION:
+<reasoning>
+Step 1 - Identify relevant figures: {value1} = {table lookup}, {value2} = {table lookup}
+Step 2 - Determine operation: question asks for {change/ratio/etc} → requires {op1}, then {op2}
+Step 3 - Execute: {op1}({value1}, {value2}) = {intermediate}
+Step 4 - Execute: {op2}({intermediate}, {value3}) = {result}
+</reasoning>
+<answer>{final_numeric_answer}</answer>
+```
+
+### 2. `MehdiHosseiniMoghadam/ConvFinQA` (or `AdaptLLM/ConvFinQA`)
+**Why it beats baseline:** ConvFinQA extends FinQA into multi-turn dialogue (14,115 questions in 3,892 conversations) where **60%+ of questions depend on a prior turn's answer**. Independent benchmarking (Beancount.io, 2026) documents that models which ace single-shot FinQA "collapse the moment a question references something said two turns ago" — this is a specific, well-documented, currently-live failure mode distinct from raw arithmetic ability, i.e., state-tracking under numerical reasoning. This is your best bet for "Forensic Accounting Reasoning" since forensic work is inherently sequential (find the anomaly → trace it → recompute).
+**Row plan:** Flatten to turn-level; take ~2,000 turns, oversampling "Type II hybrid" conversations (cross-topic dependency) since those are the harder, higher-signal examples.
+**Prompt/Completion mapping:**
+```
+PROMPT: "CONVERSATION HISTORY:
+Q1: {prior_question} A1: {prior_answer}
+[...]
+TABLE/TEXT CONTEXT: {context}
+CURRENT QUESTION: {question}"
+
+COMPLETION:
+<reasoning>
+Step 1 - Resolve reference: "{ambiguous term in question}" refers to {value/turn from history}
+Step 2 - Retrieve new figure: {value} from {table cell}
+Step 3 - Combine with prior state: {op}({carried_value}, {new_value})
+Step 4 - Compute: {result}
+</reasoning>
+<answer>{final_answer}</answer>
+```
+
+### 3. `cerebras/TAT-QA-Arithmetic-CoT`
+**Why it beats baseline:** This is uniquely valuable because it was built to **fix a documented arithmetic failure mode**: Cerebras found that training on standard TAT-QA (single-shot "produce the final equation") caused models to make arithmetic errors on downstream ConvFinQA-style tasks, and adding explicit step-by-step CoT traces produced a **+10 point accuracy jump**. In other words, this dataset's entire purpose is closing the exact gap you're targeting — it's pre-validated to work for this failure mode, generated over Llama-3-70B-Instruct (very similar base to your Llama-3.3-70B target), so the reasoning style is already well-matched to your model family.
+**Row plan:** Use as your full ~2,000-row allotment, or split 1,200 from this + 800 from FinQA (#1) for arithmetic-style diversity if you want a blended set.
+**Prompt/Completion mapping:** This dataset already ships in CoT format — minimal reformatting needed. Preserve its native step-decomposition structure and just wrap it in your reasoning-block tags:
+```
+PROMPT: "{original TAT-QA question + table/text context}"
+
+COMPLETION:
+<reasoning>
+{native step-by-step arithmetic decomposition already present in dataset — do not paraphrase, preserve exact intermediate values}
+</reasoning>
+<answer>{final_answer}</answer>
+```
+
+---
+
+## Cross-Track Notes on Winning the Blind Judge
+
+- **Consistent `<reasoning>...</reasoning><answer>...</answer>` tagging across both tracks** matters more than dataset choice alone — Claude-as-judge specifically rewards outputs where the final answer is traceable to shown work, and penalizes confident-but-ungrounded assertions (which is the base model's dominant failure mode in both domains).
+- With LoRA r=32/α=64 on 2,000 rows, avoid mixing task formats within a single 2,000-row budget more than 3 ways — pick your primary sub-skill (e.g., FinQA arithmetic-composition *or* ConvFinQA state-tracking) and let the other datasets be minority augmentation, or you'll dilute the LoRA's effective specialization at this scale.
+- Reserve ~10% of each 2,000-row budget as a held-out dev slice to sanity-check reasoning-trace faithfulness before you spend judge credits — a bad trace pattern (e.g., hallucinated intermediate values) will get amplified by the fine-tune and actively hurt your win rate.
