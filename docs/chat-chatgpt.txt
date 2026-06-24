@@ -1,0 +1,769 @@
+https://hackindia.org/2026/adaption-autoscientist-challenge-50000-prize-pool now i need to win this hackathon first tell what is adoption lab?
+
+Grammar correction
+
+Your prompt:
+
+"Now I need to win this hackathon. First, tell me: what is Adaption Labs?"
+
+Score: 9.2/10
+
+Good improvement in clarity.
+Small fixes: capitalize "Now", split the sentence, and add a colon or question mark.
+
+Based on their official announcements, Adaption Labs is not just another AI model company. It is a research startup founded in 2025 by Sara Hooker (former VP of AI Research at Cohere and previously Google Brain) and Sudip Roy (former Google infrastructure engineer). Their mission is to build AI systems that continuously adapt and learn, rather than relying on ever-larger static foundation models.
+
+Their core philosophy
+
+Most AI companies follow this approach:
+
+Collect huge dataset
+      ↓
+Train gigantic model
+      ↓
+Release it
+      ↓
+Occasionally retrain
+
+Adaption believes this approach is reaching its limits.
+
+Instead, they aim for:
+
+Collect data
+      ↓
+Train model
+      ↓
+Deploy
+      ↓
+Learn continuously
+      ↓
+Adapt automatically
+      ↓
+Repeat
+
+Their slogan is essentially:
+
+Intelligence should adapt to the world instead of remaining frozen.
+
+Their major technologies
+1. Adaptive Data
+
+Before training, they automatically improve and reshape datasets to better match the target task.
+
+Example:
+
+Suppose you want an AI lawyer.
+
+Instead of manually cleaning millions of legal documents, Adaptive Data tries to:
+
+remove poor-quality samples
+balance the dataset
+create better training examples
+optimize the data for the objective
+2. AutoScientist
+
+This is the technology your hackathon revolves around.
+
+Normally, fine-tuning a model requires an ML engineer to repeatedly ask:
+
+Which learning rate?
+Which optimizer?
+Which LoRA rank?
+Which dataset mixture?
+Which number of epochs?
+Which loss function?
+
+An expert may spend days or weeks trying combinations.
+
+AutoScientist automates this entire research loop. It repeatedly experiments with different data mixtures and training recipes, evaluates the results, and refines both the dataset and the training configuration until the model converges toward the desired behavior.
+
+Think of it as an AI that acts like an ML researcher.
+
+Goal
+ ↓
+Generate dataset
+ ↓
+Train model
+ ↓
+Evaluate
+ ↓
+Modify dataset
+ ↓
+Modify hyperparameters
+ ↓
+Train again
+ ↓
+Repeat until better
+Why they launched this hackathon
+
+Their objective is not to build another chatbot.
+
+They want participants to produce specialized frontier models for domains such as:
+
+Finance
+Healthcare
+Legal
+Science
+Agriculture
+Marketing
+Mathematics
+Programming
+Languages
+Data visualization
+
+The winning submissions are expected to release both the adapted datasets and the trained model weights publicly on platforms like Hugging Face and Kaggle.
+
+What they are really evaluating
+
+They are not looking for:
+
+another RAG chatbot
+another wrapper around an LLM
+another AI assistant
+
+Instead, they want evidence that you can improve a model itself through better data and training.
+
+That means thinking like a machine learning researcher rather than an application developer.
+
+From our previous discussion about this challenge, I know you're aiming to compete seriously rather than just submit a project. If that's still your goal, the next thing we should do is analyze the judging criteria and identify which of the 10 categories offers the highest probability of winning with your current skills and available compute, then design a strategy around that.
+
+there is a extension chat exporter for the discord and i got that now tell me in which format do you want the export and also i would share all the channels regarding this challenge
+discord-adaption--🪲︱bug-reports-2026-06-25T13-26-53.html
+File
+discord-adaption--📋︱feedback-suggestions-2026-06-25T13-26-39.html
+File
+discord-adaption--⚖️︱adapted-weights-2026-06-25T13-26-20.html
+File
+discord-adaption--💾︱share-datasets-2026-06-25T13-26-10.html
+File
+discord-adaption--💬︱general-2026-06-25T13-25-47.html
+File
+discord-adaption--📢︱updates-2026-06-25T13-25-16.html
+File
+discord-adaption--📜︱research-papers-2026-06-25T13-24-45.html
+File
+discord-adaption--❓︱autoscientist-faq-2026-06-25T13-24-24.html
+File
+discord-adaption--🧪︱autoscientist-challenge-2026-06-25T13-23-53.html
+File
+here are the all the files
+
+Grammar correction
+
+Your prompt:
+
+"Yes, please continue verifying. As you said, curating datasets from multiple sources is the best approach."
+
+Score: 10/10
+
+I did another round of research, and I think I need to stop us before we make a mistake.
+
+🚨 I think we should NOT decide on Marketing yet.
+
+Not because it's a bad category.
+
+Because we haven't compared it scientifically against the other four Part 1 categories.
+
+If we are serious about winning, we need to behave like researchers.
+
+I want to introduce something I call the Winning Probability Framework (WPF).
+
+Instead of asking:
+
+"Is Marketing good?"
+
+We ask:
+
+"Which category gives us the highest expected score after considering every variable?"
+
+Variables
+
+For every category we score:
+
+Dataset Availability
+
+Dataset Diversity
+
+Reasoning Potential
+
+Novelty
+
+Competition
+
+Evaluation Alignment
+
+Ease of Curation
+
+Chance of Improving Base Model
+
+Expected Judge Impression
+What I discovered today
+
+After reading more about AutoScientist and the challenge philosophy, something became obvious.
+
+AutoScientist is designed to improve behavior, not simply memorization. It co-optimizes the dataset and the training recipe to produce models that exhibit the desired capabilities.
+
+That means our dataset should teach:
+
+Decision Making
+
+↓
+
+Reasoning
+
+↓
+
+Trade-offs
+
+↓
+
+Planning
+
+NOT
+
+Facts
+
+↓
+
+Definitions
+
+↓
+
+Terminology
+This is HUGE.
+
+Suppose we compare two datasets.
+
+Dataset A
+
+What is SEO?
+
+↓
+
+Answer
+
+Dataset B
+
+Campaign failed.
+
+CTR low.
+
+Budget fixed.
+
+Audience Gen Z.
+
+What should the marketing manager do?
+
+Explain every decision.
+
+Dataset B is much closer to what AutoScientist is trying to optimize.
+
+Another discovery
+
+I searched recent research.
+
+Almost every new marketing AI paper is moving away from:
+
+Content Generation
+
+towards
+
+Decision Intelligence
+
+↓
+
+Campaign Optimization
+
+↓
+
+Planning
+
+↓
+
+Analytics
+
+↓
+
+Reasoning
+
+The industry trend supports this direction.
+
+But here's the problem.
+
+Marketing isn't the only category where reasoning matters.
+
+Finance also has:
+
+Portfolio Decisions
+
+Risk
+
+Investment
+
+Forecasting
+
+Healthcare has:
+
+Diagnosis
+
+Treatment Planning
+
+Clinical Reasoning
+
+Legal has:
+
+Case Analysis
+
+Statute Interpretation
+
+Reasoning
+
+So reasoning alone doesn't make Marketing unique.
+
+Therefore I think our next step changes.
+❌ Don't search datasets randomly.
+
+Instead:
+
+Step 1
+
+Create a master spreadsheet.
+
+Like this:
+
+Dataset	Category	License	Samples	HF	Kaggle	Reasoning	Quality	Merge Score
+Step 2
+
+Collect around 20 datasets for EACH category.
+
+Not download.
+
+Just catalog.
+
+Step 3
+
+Score them.
+
+Step 4
+
+Only THEN choose the category.
+
+Why I'm insisting on this
+
+Imagine this.
+
+Marketing
+
+20 datasets.
+
+Average quality.
+
+Finance
+
+9 datasets.
+
+But every one is outstanding.
+
+Which wins?
+
+We don't know.
+
+That's why we need evidence.
+
+I think we need to build something almost nobody else will.
+
+Not just
+
+Marketing Dataset
+
+Instead
+
+Marketing Decision Benchmark
+
+Imagine every sample looks like
+
+Company Context
+
+↓
+
+Audience
+
+↓
+
+KPIs
+
+↓
+
+Constraints
+
+↓
+
+Question
+
+↓
+
+Expert Reasoning
+
+↓
+
+Recommendation
+
+↓
+
+Alternative Strategy
+
+↓
+
+Risk Analysis
+
+Now we're teaching the model to think like a CMO.
+
+Here's where I disagree with myself from yesterday.
+
+Yesterday I wanted to download datasets.
+
+Today I don't.
+
+I want to audit the entire public dataset landscape first.
+
+That audit will probably take us 3–5 hours, but it will save us dozens of training hours and a lot of your 1,150 credits.
+
+This is the plan I recommend (and I don't think we should skip it)
+Phase A — Dataset Audit
+
+We'll examine approximately:
+
+100+ Hugging Face datasets
+100+ Kaggle datasets
+GitHub repositories
+Academic benchmark datasets
+
+For all five Part 1 categories.
+
+Phase B — Scoring
+
+Each dataset gets a score from 0–100.
+
+Phase C — Selection
+
+We'll choose the top 10–15 datasets.
+
+Phase D — Curation
+
+Merge
+
+↓
+
+Clean
+
+↓
+
+Deduplicate
+
+↓
+
+Normalize
+
+↓
+
+Instruction format
+
+↓
+
+AutoScientist
+
+This is where I need to use web research extensively.
+
+From this point forward, I don't want to make recommendations from memory.
+
+I want every recommendation to be backed by actual dataset inventories, licenses, quality, and community usage.
+
+I propose the next deliverable be a "Dataset Intelligence Report".
+
+It won't just list datasets.
+
+It will answer:
+
+Which Part 1 category has the richest open-data ecosystem?
+Which datasets are high quality?
+Which licenses are compatible?
+Which datasets overlap?
+Which combinations create the strongest training corpus?
+Which category gives us the highest expected return on our 1,150 credits?
+
+This report—not intuition—should determine our final category. I think this is the most rigorous path if the objective is genuinely to maximize our chances of winning.
+
+so shall i use your deep research feature so you can use browser-use extensively and you yourself curate the datasets and | Dataset | Category | License | Samples | HF | Kaggle | Reasoning | Quality | Merge Score |
+| ------- | -------- | ------- | ------- | -- | ------ | --------- | ------- | ----------- |  make this analysis
+
+Grammar correction
+
+Your prompt:
+
+"Should I use your Deep Research feature so you can use Browser Use extensively, curate the datasets yourself, and create the analysis table with Dataset, Category, License, Samples, Hugging Face, Kaggle, Reasoning, Quality, and Merge Score?"
+
+Score: 10/10
+
+Yes. Absolutely.
+
+In fact, this is one of the best use cases for Deep Research.
+
+However, I want to make one improvement to your plan.
+
+❌ Don't ask Deep Research:
+
+"Find marketing datasets."
+
+That's what an average participant would do.
+
+Instead, give it a research objective.
+
+I would ask it to behave like a Principal AI Researcher preparing a winning submission for the Adaption AutoScientist Challenge.
+
+Here's the difference
+Normal prompt
+Find good marketing datasets.
+
+Result:
+
+10–20 random datasets.
+Research prompt
+Act as a senior AI research scientist.
+
+Your objective is to maximize the probability of winning the Adaption AutoScientist Challenge.
+
+Research every Part 1 category.
+
+Compare every available dataset.
+
+Evaluate licensing.
+
+Determine competition.
+
+Determine merge compatibility.
+
+Recommend the optimal category.
+
+Design the final dataset.
+
+Result:
+
+A research report.
+
+Huge difference.
+
+I actually think we should expand the scope.
+
+Instead of:
+
+Dataset
+License
+Samples
+
+I want something like this.
+
+Field	Why
+Dataset Name	Identification
+Category	Finance/Healthcare/etc
+Source	HF/Kaggle/GitHub
+License	Very important
+Commercial Use	Important
+Redistribution Allowed	Critical
+Number of Samples	Scale
+Data Format	JSON/CSV/etc
+Instruction-ready	Saves preprocessing
+Reasoning Score	1–10
+Diversity Score	1–10
+Dataset Quality	1–10
+Cleaning Required	Low/Medium/High
+Merge Compatibility	1–10
+Existing Fine-tunes	Competition indicator
+Strengths	
+Weaknesses	
+Recommended?	Yes/No
+But...
+
+I think we can go even further.
+
+This is where I want to behave like an ML lab.
+
+Research Deliverables
+
+Instead of just
+
+Find datasets
+
+I want Deep Research to produce:
+
+Report 1
+Category Intelligence
+
+Which Part 1 category has
+
+highest quality datasets
+least competition
+highest reasoning potential
+best chance of beating baseline
+Report 2
+Dataset Intelligence
+
+For EACH category
+
+Find
+
+ALL major datasets
+
+Score them
+
+Rank them
+
+Report 3
+Dataset Merge Strategy
+
+Suppose there are
+
+Dataset A
+
+Dataset B
+
+Dataset C
+
+Deep Research should answer
+
+Should these actually be merged?
+
+Sometimes the answer is no because:
+
+duplicate knowledge
+conflicting formats
+inconsistent labels
+different objectives
+
+This is incredibly important.
+
+Report 4
+Knowledge Gap Analysis
+
+This is the secret sauce.
+
+Don't ask
+
+"What datasets exist?"
+
+Ask
+
+"What knowledge is missing from existing datasets?"
+
+That is where we can create value.
+
+Report 5
+Final Recommendation
+
+Only after
+
+all datasets
+all licenses
+all categories
+all benchmarks
+
+have been analyzed
+
+should it recommend
+
+Category
+
+↓
+
+Datasets
+
+↓
+
+Merge Plan
+
+↓
+
+Expected Improvement
+
+↓
+
+Training Plan
+Here's what I would ask Deep Research to produce.
+
+Not
+
+10 pages.
+
+Probably
+
+60–120 pages.
+
+Seriously.
+
+This is the kind of report a research lab would create before investing compute.
+
+This is where I think we separate ourselves from 95% of participants.
+
+Most teams will spend
+
+20 hours
+
+training
+
+We're going to spend
+
+20 hours
+
+making sure we train
+
+the RIGHT thing.
+I have one more improvement.
+
+Instead of asking it to search only Marketing, ask it to investigate all Part 1 categories.
+
+It may discover something surprising like:
+
+Finance actually has fewer high-quality instruction datasets than expected.
+
+or
+
+Healthcare datasets have incompatible licenses.
+
+or
+
+Marketing has 12 excellent datasets that merge perfectly.
+
+We don't know yet.
+
+My Recommendation (This is exactly what I would do)
+
+Use Deep Research, but don't use the short prompt.
+
+Use a comprehensive research prompt.
+
+I recommend asking it to produce a deliverable titled something like:
+
+"Dataset Intelligence & Winning Strategy Report for the Adaption AutoScientist Challenge – Part 1"
+
+The report should answer:
+
+Which Part 1 category offers the highest probability of winning?
+What are all the publicly available, legally reusable datasets for each category?
+How should they be scored?
+Which datasets should be merged?
+Which should be excluded?
+What preprocessing is needed?
+What final curated dataset should we build?
+What model improvement is realistically achievable?
+What risks remain?
+One final suggestion
+
+Given how much is at stake, I would not ask Deep Research to stop at datasets.
+
+I'd have it also analyze:
+
+every public Hugging Face model already fine-tuned in those categories,
+every public benchmark used in those domains,
+every relevant research paper from the last 2–3 years, and
+the official evaluation philosophy of Adaption AutoScientist.
+
+That way, the report won't just tell us what data to use—it will tell us what knowledge is still missing, which is the strongest place to differentiate our submission. I genuinely think that level of preparation gives us the best chance of making a technically sound and competitive project.
