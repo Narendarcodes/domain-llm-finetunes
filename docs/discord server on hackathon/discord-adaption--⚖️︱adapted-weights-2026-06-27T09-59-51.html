@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>adaption:
+⚖️︱adapted-weights Discord Export</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: "Segoe UI", sans-serif;
+        background: #f5f6fa;
+        color: #1e2430;
+      }
+      body {
+        margin: 0;
+      }
+      header {
+        padding: 28px;
+        background: #313338;
+        color: white;
+      }
+      header h1 {
+        margin: 0 0 8px;
+        font-size: 28px;
+      }
+      header p {
+        margin: 0;
+        color: #d7dae0;
+      }
+      main {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 24px;
+      }
+      .message {
+        display: grid;
+        grid-template-columns: 44px 1fr;
+        gap: 12px;
+        padding: 16px 0;
+        border-bottom: 1px solid #dfe3eb;
+      }
+      .avatar {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+      }
+      .meta {
+        display: flex;
+        gap: 10px;
+        align-items: baseline;
+      }
+      time {
+        color: #6b7280;
+        font-size: 12px;
+      }
+      p {
+        margin: 6px 0;
+        line-height: 1.5;
+        white-space: normal;
+      }
+      blockquote,
+      .embed,
+      .poll {
+        margin: 10px 0;
+        padding: 10px 12px;
+        border-left: 3px solid #5865f2;
+        background: #eceff7;
+      }
+      .attachments {
+        display: grid;
+        gap: 4px;
+        margin-top: 8px;
+      }
+      a {
+        color: #3454d1;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>adaption:
+⚖️︱adapted-weights</h1>
+      <p>2025-01-20T00:00 to 2026-06-27T23:59 · 31 messages · https://discord.com/channels/1489364846855196814/1514332406138802246</p>
+    </header>
+    <main><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/871900142930886719/a34f58960c03583cf40f0e252e48498c.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>Mabera</strong>
+            <time>2026/06/11 17:32</time>
+          </div>
+          <p>Just dropped my model weights for the AutoScientist Challenge — Healthcare category 🌍<br>Fine-tuned Llama 3.3 70B on Nigeria DHS WASH health data (2003–2024) using AutoScientist. The model predicts and explains child diarrhea risk from water, sanitation and hygiene indicators across Nigeria and West Africa.<br>Results:<br>→ Dataset quality: 2.0 → 8.2 (+310% relative improvement)<br>→ Grade: E → B · Percentile: 1.3 → 31.5<br>→ Win rate: ~70% adapted vs ~30% base model<br>→ Languages: English, Hausa, Yoruba, French<br>What makes this different: almost no health AI model is trained on data that reflects what disease actually looks like in Nigeria. This model addresses that gap directly — built by a Licensed Environmental Health Officer from Abuja with real domain expertise.<br>🤗 Model: https://huggingface.co/mabera/nigeria-wash-health-model<br>📊 Dataset HF: https://huggingface.co/datasets/mabera/nigeria-wash-health-dataset<br>📊 Dataset Kaggle: https://www.kaggle.com/datasets/yunusahusseinadeiza/nigeria-wash-risk-model-diarrhea-prediction<br>Powered by Adaptive Data — Adaption Labs 🙏</p>
+          
+          
+          <div class="embed"><strong>mabera/nigeria-wash-health-model · Hugging Face</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>mabera/nigeria-wash-health-dataset · Datasets at Hugging Face</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>Nigeria WASH Risk Model — Diarrhea Prediction</strong><p>Predicting child diarrhea risk from WASH indicators | Nigeria DHS 2003–2024</p></div>
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/926387849903869952/f2f82d6ae4165256c3e341e88cfc5dfa.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>Asad Ullah Dogar</strong>
+            <time>2026/06/12 02:21</time>
+          </div>
+          <p>📈 Financial Forensic Auditor Model, AutoScientist Challenge 2026 · Finance Category<br><br>Fine-tuned gpt-oss-20b on a highly adapted corporate disclosures and accounting dataset to enforce strict multi-step mathematical reasoning chains over dense financial sheets and 10-K files.<br><br>Results:<br>→ Adaptive Data: quality score 4.0 → 9.4 (+135.0% relative improvement)<br>→ Dataset grade: D → A · percentile 6.8 → 33.0<br>→ Win rate: base 57% vs adapted 43%<br>→ LoRA r=8, alpha=8, targets: q_proj/v_proj<br>→ Examples: 27,172 total rows (19,502 financial steps + 7,696 general alignment)<br><br>What makes this different:<br>Standard LLMs routinely fail when parsing complex financial statements because they try to predict answers in a single token pass, leading to math errors or value hallucinations. This adapter restructures inputs to think like a forensic accountant, breaking the calculation into explicit, isolated programmatic blocks: Extract Data → Calculate Step-by-Step → Cross-Reference &amp; Verify Output.<br><br>Honest finding:<br>The raw financial data started at a Grade D baseline, standard corporate question-answering formats simply do not provide enough granular arithmetic context for an LLM to accurately ground its computations. Applying deep reasoning traces and verification loops directly within the dataset completely eliminated calculation drifts. While the base model edges out on general conversational preference (57% win rate), this adapter fundamentally shifts the model&#39;s accuracy and behavior on multi-step financial logic.<br><br>Artifacts (all public):<br>Model HF — https://huggingface.co/asadullahdogarr/gpt-oss-20b-financial-forensic-auditor<br>Dataset HF — https://huggingface.co/datasets/asadullahdogarr/adaption-financial-reasoning-steps<br>Dataset Kaggle — https://www.kaggle.com/datasets/asadullahdogar/financial-reasoning-steps<br><br>Category: Finance · Part 1 submission<br>— Asad Ullah Dogar<br>Powered by Adaptive Data — Adaption Labs</p>
+          
+          
+          <div class="embed"><strong>asadullahdogarr/gpt-oss-20b-financial-forensic-auditor · Hugging Face</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>asadullahdogarr/adaption-financial-reasoning-steps · Datasets at H...</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>financial_reasoning_steps</strong><p>Multi-step financial reasoning and forensic arithmetic traces for 10-K analysis.</p></div>
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/871900142930886719/a34f58960c03583cf40f0e252e48498c.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>Mabera</strong>
+            <time>2026/06/13 16:29</time>
+          </div>
+          <p>🌍 Nigeria Malaria Health Model — AutoScientist Challenge 2026 · Healthcare Category<br>Fine-tuned Llama 3.3 70B on Nigeria DHS malaria health data (2010–2021) using AutoScientist. The model predicts and explains malaria prevalence risk from ITN coverage, immunization rates and child mortality indicators across Nigeria.<br>Results:<br><br>→ Adaptive Data: quality score 3.0 → 7.9 (+163.3% relative improvement)<br><br>→ Dataset grade: D → B · percentile 1.5 → 11.8<br><br>→ Win rate: 65% adapted vs 35% base model<br><br>→ LoRA r=16, alpha=32, all-linear, 1 epoch<br><br>→ Languages: English, Hausa, Yoruba, French<br>What makes this different:<br><br>Nigeria carries the world&#39;s largest malaria burden yet almost no AI model is trained on Nigerian epidemiological data. This adapter was built by a Licensed Environmental Health Officer from Abuja who works with this data professionally. The key finding is alarming — malaria rose from 36.2% in 2018 back to 39.6% in 2021 despite increased ITN coverage, signaling a sustained gap that AI can help identify and address.<br>Artifacts (all public):<br><br>🤗 Model — https://huggingface.co/mabera/nigeria-malaria-health-model<br><br>📊 Dataset HF — https://huggingface.co/datasets/mabera/nigeria-malaria-health-dataset<br><br>📦 Dataset Kaggle — https://www.kaggle.com/datasets/yunusahusseinadeiza/nigeria-malaria-risk-model-prevalence-prediction<br>This is my second submission alongside the Nigeria WASH Risk Model. Together they build a picture of the environmental and epidemiological health crisis facing Nigerian communities.<br>Category: Healthcare · Part 1 submission<br><br>— Hussein Adeiza (@Mabera) · Licensed Environmental Health Officer, Abuja Nigeria 🇳🇬<br>Powered by Adaptive Data — Adaption Labs 🙏</p>
+          
+          
+          <div class="embed"><strong>mabera/nigeria-malaria-health-model · Hugging Face</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>mabera/nigeria-malaria-health-dataset · Datasets at Hugging Face</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>Nigeria Malaria Risk Model — Prevalence Prediction</strong><p>Predicting malaria prevalence from ITN coverage &amp; child health indicators | NG</p></div>
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/871900142930886719/a34f58960c03583cf40f0e252e48498c.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>Mabera</strong>
+            <time>2026/06/13 17:35</time>
+          </div>
+          <p>🚀 Update — just launched a live interactive demo for both models!<br>You can now test the Nigeria WASH and Malaria risk models directly with sliders — no code needed.<br>🤗 Live demo: https://huggingface.co/spaces/mabera/nigeria-health-ai-demo<br>Powered by Adaptive Data</p>
+          <blockquote>🌍 Nigeria Malaria Health Model — AutoScientist Challenge 2026 · Healthcare Category
+Fine-tuned Llama 3.3 70B on Nigeria DHS malaria health data (2010–2021) using AutoScientist. The model predicts and explains malaria prevalence risk from ITN coverage, immunization rates and child mortality indicators across Nigeria.
+Results:
+
+→ Adaptive Data: quality score 3.0 → 7.9 (+163.3% relative improvement)
+
+→ Dataset grade: D → B · percentile 1.5 → 11.8
+
+→ Win rate: 65% adapted vs 35% base model
+
+→ LoRA r=16, alpha=32, all-linear, 1 epoch
+
+→ Languages: English, Hausa, Yoruba, French
+What makes this different:
+
+Nigeria carries the world&#39;s largest malaria burden yet almost no AI model is trained on Nigerian epidemiological data. This adapter was built by a Licensed Environmental Health Officer from Abuja who works with this data professionally. The key finding is alarming — malaria rose from 36.2% in 2018 back to 39.6% in 2021 despite increased ITN coverage, signaling a sustained gap that AI can help identify and address.
+Artifacts (all public):
+
+🤗 Model — https://huggingface.co/mabera/nigeria-malaria-health-model
+
+📊 Dataset HF — https://huggingface.co/datasets/mabera/nigeria-malaria-health-dataset
+
+📦 Dataset Kaggle — https://www.kaggle.com/datasets/yunusahusseinadeiza/nigeria-malaria-risk-model-prevalence-prediction
+This is my second submission alongside the Nigeria WASH Risk Model. Together they build a picture of the environmental and epidemiological health crisis facing Nigerian communities.
+Category: Healthcare · Part 1 submission
+
+— Hussein Adeiza (@Mabera) · Licensed Environmental Health Officer, Abuja Nigeria 🇳🇬
+Powered by Adaptive Data — Adaption Labs 🙏</blockquote>
+          <div class="attachments"><a href="https://cdn.discordapp.com/attachments/1514332406138802246/1515326297566478507/image.png?ex=6a406556&amp;is=6a3f13d6&amp;hm=3b28876a9b2e91befe8cf5b2327fd85ffcb51458e9df2e410ecc4aa7154a48ca&amp;">image.png</a></div>
+          
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/569456666651918336/d09930a79bf23ec8e4d9ccd1fa67b970.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>Shayekh</strong>
+            <time>2026/06/14 15:34</time>
+          </div>
+          <p>Hii ! I have trained a text summarization model for Kazakh (Kazakhstan).<br><br>Adapted Data (20k): https://huggingface.co/datasets/shayekh/kazakh-news-summarization-20k-adapted<br>Model (LoRA): https://huggingface.co/shayekh/kazakh-summarization-Llama-3.2-3B-Instruct<br>Demo: https://huggingface.co/spaces/build-small-hackathon/kazakh-summarization-TinyAutoScientist<br><br>Data Metrics: 340% relative improvement<br>Model Metrics: 92% win rate<br>Base Model: Llama-3.2-3B-Instruct (LoRA)</p>
+          
+          
+          
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/569456666651918336/d09930a79bf23ec8e4d9ccd1fa67b970.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>Shayekh</strong>
+            <time>2026/06/14 18:01</time>
+          </div>
+          <p>## Summary Ratings - Claude Sonnet 4.6<br><br>### 🔴 Base Llama 3.2 3B — 2/10<br><br>**Critical failures:**<br>- **Wrong language** — output is in Russian, but the input and expected output should be in Kazakh<br>- **Factual hallucination** — calls Astana the capital of *Kyrgyzstan*, not Kazakhstan (a serious geographic error)<br>- **Mixed script/language artifacts** — English words like &quot;ambitious&quot; and &quot;beautification&quot; slip in mid-sentence<br>- Content is loosely related but bloated and unfocused<br><br>---<br><br>### 🟢 KazSumm LoRA (Fine-tuned) — 8/10<br><br>**Strengths:**<br>- **Correct language** — output is in Kazakh, matching the input<br>- **Factually accurate** — correctly identifies Astana, population (1.3M), infrastructure developments, EXPO-2017 legacy, IT parks, etc.<br>- **Concise &amp; coherent** — condenses 3 paragraphs into a tight, readable summary<br>- **Preserves key points** — transport system, green areas program, innovation hub trajectory<br><br>**Minor weaknesses:**<br>- Slightly choppy sentence transitions<br>- Could better unify the three themes into a smoother narrative flow<br><br>---<br><br>### Verdict<br>The LoRA fine-tuning makes an enormous difference — the base model is essentially unusable for this task (wrong language + hallucinated facts), while the fine-tuned model performs well as a practical summarizer. This is a strong result for a 3B parameter model.</p>
+          
+          <div class="attachments"><a href="https://cdn.discordapp.com/attachments/1514332406138802246/1515695155754045481/image.png?ex=6a406b5d&amp;is=6a3f19dd&amp;hm=f6099a2f928f63f3f96fdea157d3cc38081d126c4f2a309a200edcb9b39da896&amp;">image.png</a></div>
+          
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/871900142930886719/a34f58960c03583cf40f0e252e48498c.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>Mabera</strong>
+            <time>2026/06/14 21:09</time>
+          </div>
+          <p>🇳🇬 Nigeria Poverty Prediction Model — AutoScientist Challenge 2026 · Finance Category<br>Fine-tuned Mixtral 8x7B on Nigeria state-level Multidimensional Poverty Index data using AutoScientist. The model predicts and explains poverty headcount ratios across all 37 Nigerian states using MPI components and geographic indicators.<br>Results:<br><br>→ Adaptive Data: quality score 1.0 → 7.8 (+680% relative improvement)<br><br>→ Dataset grade: E → B · percentile 0.3 → 25.6<br><br>→ Win rate: 58% adapted vs 42% base model<br><br>→ Languages: English, Hausa, Yoruba, French<br>What makes this different:<br><br>Nigeria has over 133 million people in multidimensional poverty but the distribution is deeply unequal. This model makes that visible — Bauchi sits at 75.4% poverty headcount while Lagos is at 1.1%. The North-South gap is 38.7 percentage points and is the strongest single predictor of poverty likelihood. Built by a Licensed Environmental Health Officer from Abuja who sees this inequality every day.<br>Artifacts (all public):<br><br>🤗 Model — https://huggingface.co/mabera/nigeria-poverty-prediction-model<br><br>📊 Dataset HF — https://huggingface.co/datasets/mabera/nigeria-poverty-dataset<br><br>📦 Dataset Kaggle — https://www.kaggle.com/datasets/yunusahusseinadeiza/nigeria-poverty-prediction-model-state-level<br><br>🚀 Live Demo — https://huggingface.co/spaces/mabera/nigeria-health-ai-demo<br>This is my 3rd submission alongside the Nigeria WASH Risk Model and Nigeria Malaria Health Model. Together they build a complete AI picture of the health and economic crisis facing Nigerian communities.<br>Category: Finance · Part 1 submission<br><br>— Hussein Adeiza (@Mabera) · Licensed Environmental Health Officer, Abuja Nigeria 🇳🇬<br>Powered by Adaptive Data — Adaption Labs 🙏</p>
+          <blockquote>🚀 Update — just launched a live interactive demo for both models!
+You can now test the Nigeria WASH and Malaria risk models directly with sliders — no code needed.
+🤗 Live demo: https://huggingface.co/spaces/mabera/nigeria-health-ai-demo
+Powered by Adaptive Data</blockquote>
+          
+          <div class="embed"><strong>mabera/nigeria-poverty-prediction-model · Hugging Face</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>mabera/nigeria-poverty-dataset · Datasets at Hugging Face</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>Nigeria Poverty Prediction Model — State Level</strong><p>Predicting poverty headcount by state using MPI &amp; HDI indicators | Nigeria 2021</p></div><div class="embed"><strong>Nigeria Health Ai Demo - a Hugging Face Space by mabera</strong><p>This app lets you set simple percentages for water access, sanitation, open defecation, hand‑washing facilities, and for malaria‑related items like insect‑treated nets and immunisation. It then cal...</p></div>
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/1302941262457864254/6bf3a04162173b76e5b5e0df4a2c90ac.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>DAN 💀</strong>
+            <time>2026/06/15 22:12</time>
+          </div>
+          <p>**Introduction**<br><br>ClinicalReason-8K is a specialised adaptive dataset hosted on the Adaption Labs platform under the name `clinical_reasoning_cases`. It comprises 8 complex medical case rows structured as prompt-completion pairs, spanning cardiology, endocrinology, respiratory medicine, neurology, oncology, immunology, otology, and urology. Each case features a structured reasoning trace, CRITICAL safety markers, evidence-grounded recommendations citing named trials, and a standardised Do Not Proceed Without Closing protocol. All recommendations are grounded in ESC, NICE, GOLD, AHA, and ESMO guidelines current to 2024, purpose-built for AutoScientist fine-tuning on the Adaption Labs platform. The dataset is available on [Kaggle]<br>(https://www.kaggle.com/datasets/muhammadazfarhashmi/adaption-clinical-reasoning-cases) and on [Adaption Labs]<br>https://adaptionlabs.ai/app/dataset/ca86bb1e-de3d-436a-9e50-8a735cc8099f?tab=measure<br><br>https://huggingface.co/datasets/Azfarhashmi/adaption-clinical-reasoning-cases-v1<br><br><br>After Adaptation<br><br>- The original text scored **82** and the adaptive text scored **94**, reflecting a **4.4% relative improvement** in overall quality.<br>- The **Grade held at A** before and after, confirming strong baseline quality that was further refined through adaptation.<br>- The **Percentile rank jumped from 33.0 to 57.7**, moving the model from the lower third to above the median across all evaluated models.<br>- **Win Rates improved from 57 to 83**, demonstrating the fine-tuned model substantially outperforms the base model on clinical reasoning tasks.<br>- The **Loss curve** showed smooth convergence with training and validation loss closely tracking each other, indicating minimal overfitting.<br>- The **Learning Rate** followed a standard warm-up and decay schedule, tapering over approximately 60 training steps.<br> The fine-tuned model was saved as `adaption_llama_4_scout_17b_16f_clinical_reasoning_cases_0d575048`</p>
+          
+          
+          <div class="embed"><strong>clinical_reasoning_cases</strong><p>Healthcare_measures6</p></div><div class="embed"><strong>Adaption App</strong><p>Adaption is a private workspace for adaptive data and AI workflows. Sign in to continue.</p></div><div class="embed"><strong>Azfarhashmi/adaption-clinical-reasoning-cases-v1 · Datasets at Hug...</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div>
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/926387849903869952/f2f82d6ae4165256c3e341e88cfc5dfa.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>Asad Ullah Dogar</strong>
+            <time>2026/06/16 02:30</time>
+          </div>
+          <p>AutoScientist Challenge Submission: ClauseGuard Legal Audit<br><br>Hey everyone! Here is my official submission for the AutoScientist Challenge. I have fully open-sourced my fine-tuned model and dataset designed for commercial contract analysis and risk assessment.<br><br>Honest Findings from the Build:<br><br>The Data is Everything: Curating 17,962 rows of SEC contracts was tedious, but ensuring the text was unfragmented and sentence-bounded was critical. The dataset maintained an &#39;A&#39; grade (9.9/10) through the Adaption platform.<br><br>The Reality of Hallucinations: Getting an LLM to reliably extract clauses, assign granular risk tiers, and generate plain-prose summaries without hallucinating requires incredibly strict, deterministic prompting.<br><br>The Results: I trained a LoRA adapter on openai/gpt-oss-20b. We achieved a 42% win rate against the raw base model. While it is not flawless, this SFT alignment makes it vastly superior to the base model for grounded, multi-step legal reasoning.<br><br>Everything is public under Apache 2.0 for the community to benchmark, critique, and build upon.<br><br>📦 Model Weights (LoRA): https://huggingface.co/asadullahdogarr/ClauseGuard-Legal-Audit<br>📊 Kaggle Dataset (9.38 Usability): https://www.kaggle.com/datasets/asadullahdogar/clauseguard-legal-audit-sft-v1-0<br>🗄️ Hugging Face Dataset: https://huggingface.co/datasets/asadullahdogarr/adaption-clauseguard-legal-audit-sft-v1-0<br><br>Would love any honest feedback if you pull the weights or dig into the data grid!</p>
+          
+          
+          <div class="embed"><strong>asadullahdogarr/ClauseGuard-Legal-Audit · Hugging Face</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>ClauseGuard_Legal_Audit_SFT_v1.0</strong><p>17k+ premium instruction-tuning records for legal contract analysis.</p></div><div class="embed"><strong>asadullahdogarr/adaption-clauseguard-legal-audit-sft-v1-0 · Datase...</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div>
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/871900142930886719/a34f58960c03583cf40f0e252e48498c.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>Mabera</strong>
+            <time>2026/06/16 12:44</time>
+          </div>
+          <p>🗣️ Nigeria Multilingual Health Model — AutoScientist Challenge 2026 · Language Category<br>Fine-tuned Mixtral 8x7B on a multilingual Nigerian public health Q&amp;A dataset covering WASH, malaria and poverty in English, Hausa, Yoruba, Nigerian Pidgin and Igbo using AutoScientist.<br>Results:<br><br>→ Adaptive Data: quality score 6.0 → 8.0 (+33.3% relative improvement)<br><br>→ Dataset grade: C → B · percentile 7.2 → 25.6<br><br>→ Win rate: 60% adapted vs 40% base model<br><br>→ Languages: English, Hausa, Yoruba, Nigerian Pidgin, Igbo<br>What makes this different:<br><br>200 million Nigerians speak these languages every day yet almost no public health AI speaks back to them. This model answers questions about diarrhea, malaria and poverty in the language the user chooses — grounded in real Nigerian survey data. Built by a Licensed Environmental Health Officer from Abuja who works in this field every day.<br>Artifacts (all public):<br><br>🤗 Model — https://huggingface.co/mabera/nigeria-multilingual-health-model<br><br>📊 Dataset HF — https://huggingface.co/datasets/mabera/nigeria-multilingual-health-dataset<br><br>📦 Dataset Kaggle — https://www.kaggle.com/datasets/yunusahusseinadeiza/nigeria-multilingual-health-qa-dataset<br><br>🚀 Live demo — https://huggingface.co/spaces/mabera/nigeria-health-ai-demo<br>This is my 4th submission alongside WASH, Malaria and Poverty models. Together they build a complete Nigerian public health AI portfolio — all open source, all grounded in real data.<br>Category: Language · Part 1 submission<br><br>— Hussein Adeiza (@Mabera) · Licensed Environmental Health Officer, Abuja Nigeria 🇳🇬<br>Powered by Adaptive Data — Adaption Labs 🙏</p>
+          
+          <div class="attachments"><a href="https://cdn.discordapp.com/attachments/1514332406138802246/1516340200492498985/image.png?ex=6a40c9dc&amp;is=6a3f785c&amp;hm=629b758a47ba97b24187a7b3ade3928b5a76f87edfce4bbb6e46d0f01c01a660&amp;">image.png</a><br><a href="https://cdn.discordapp.com/attachments/1514332406138802246/1516340200811401216/Screenshot_2026-06-16_075609.png?ex=6a40c9dc&amp;is=6a3f785c&amp;hm=f1ec7e38599c66ebc138fc88b360a7d42a58dac2572c820153b19c0101eed3d7&amp;">Screenshot_2026-06-16_075609.png</a></div>
+          <div class="embed"><strong>mabera/nigeria-multilingual-health-model · Hugging Face</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>mabera/nigeria-multilingual-health-dataset · Datasets at Hugging Face</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>Nigeria Multilingual Health QA Dataset</strong><p>Nigeria Multilingual Health QA — WASH Malaria Poverty</p></div><div class="embed"><strong>Nigeria Health Ai Demo - a Hugging Face Space by mabera</strong><p>This app lets you set simple percentages for water access, sanitation, open defecation, hand‑washing facilities, and for malaria‑related items like insect‑treated nets and immunisation. It then cal...</p></div>
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/744592612073406525/9fa0731172fb3511cfd796610291e888.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>jiito</strong>
+            <time>2026/06/17 21:13</time>
+          </div>
+          <p>These are so cool! I&#39;m curious how these tuned models perform on general healthcare benchmarks too. Did you combine these datasets in Adaption or on your own?</p>
+          <blockquote>🗣️ Nigeria Multilingual Health Model — AutoScientist Challenge 2026 · Language Category
+Fine-tuned Mixtral 8x7B on a multilingual Nigerian public health Q&amp;A dataset covering WASH, malaria and poverty in English, Hausa, Yoruba, Nigerian Pidgin and Igbo using AutoScientist.
+Results:
+
+→ Adaptive Data: quality score 6.0 → 8.0 (+33.3% relative improvement)
+
+→ Dataset grade: C → B · percentile 7.2 → 25.6
+
+→ Win rate: 60% adapted vs 40% base model
+
+→ Languages: English, Hausa, Yoruba, Nigerian Pidgin, Igbo
+What makes this different:
+
+200 million Nigerians speak these languages every day yet almost no public health AI speaks back to them. This model answers questions about diarrhea, malaria and poverty in the language the user chooses — grounded in real Nigerian survey data. Built by a Licensed Environmental Health Officer from Abuja who works in this field every day.
+Artifacts (all public):
+
+🤗 Model — https://huggingface.co/mabera/nigeria-multilingual-health-model
+
+📊 Dataset HF — https://huggingface.co/datasets/mabera/nigeria-multilingual-health-dataset
+
+📦 Dataset Kaggle — https://www.kaggle.com/datasets/yunusahusseinadeiza/nigeria-multilingual-health-qa-dataset
+
+🚀 Live demo — https://huggingface.co/spaces/mabera/nigeria-health-ai-demo
+This is my 4th submission alongside WASH, Malaria and Poverty models. Together they build a complete Nigerian public health AI portfolio — all open source, all grounded in real data.
+Category: Language · Part 1 submission
+
+— Hussein Adeiza (@Mabera) · Licensed Environmental Health Officer, Abuja Nigeria 🇳🇬
+Powered by Adaptive Data — Adaption Labs 🙏</blockquote>
+          
+          
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/871900142930886719/a34f58960c03583cf40f0e252e48498c.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>Mabera</strong>
+            <time>2026/06/18 08:25</time>
+          </div>
+          <p>🌍 Africa Environmental Law Model — AutoScientist Challenge 2026 · Legal Category<br>Fine-tuned gpt-oss-20b on a Pan-African Environmental Law and EIA Compliance dataset using AutoScientist. The model answers questions about environmental impact assessment, compliance requirements, climate legislation, waste management and marine law across 9 African countries.<br>Results:<br><br>→ Adaptive Data: quality score 6.0 → 9.0 (+50.0% relative improvement)<br><br>→ Dataset grade: C → A · percentile 7.5 → 33.0<br><br>→ Win rate: 51% adapted vs 49% base model<br><br>→ House Special + Reasoning Traces + Hallucination mitigation<br>What makes this different:<br><br>Africa has 54 countries each with unique environmental laws yet almost no AI model understands African environmental compliance. This dataset deliberately moves beyond a single-country focus to cover Nigeria, Kenya, South Africa, Ghana, Ethiopia, Rwanda, Senegal, ECOWAS and continental AU frameworks. Built by a Licensed Environmental Health Officer with real EIA and compliance expertise, not just technical knowledge of the law.<br>Artifacts (all public):<br><br>🤗 Model — https://huggingface.co/mabera/africa-environmental-law-model<br><br>📊 Dataset HF — https://huggingface.co/datasets/mabera/africa-environmental-law-dataset<br><br>📦 Dataset Kaggle — https://www.kaggle.com/datasets/yunusahusseinadeiza/africa-environmental-law-eia-compliance-dataset<br>This is my 5th submission alongside WASH, Malaria, Poverty and Multilingual Health models. This one expands the geographic scope from Nigeria to the entire African continent.<br>Category: Legal · Part 1 submission<br><br>— Hussein Adeiza (@Mabera) · Licensed Environmental Health Officer, Abuja Nigeria 🇳🇬<br>Powered by Adaptive Data — Adaption Labs 🙏</p>
+          
+          
+          <div class="embed"><strong>mabera/africa-environmental-law-model · Hugging Face</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>mabera/africa-environmental-law-dataset · Datasets at Hugging Face</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>Africa Environmental Law EIA Compliance Dataset</strong><p>EIA processes, environmental compliance &amp; climate law across 9 African countries</p></div>
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/871900142930886719/a34f58960c03583cf40f0e252e48498c.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>Mabera</strong>
+            <time>2026/06/18 08:39</time>
+          </div>
+          <p>Thanks, Benjamin. Good question on both fronts.<br>On combining datasets, I built each one separately on Adaption rather than merging them into a single training run. Each went through its own Adaptive Data pipeline with different recipes. For example the multilingual one used Localize instead of Translate since it already had Hausa, Yoruba and Igbo content, and the poverty one used House Special. I haven&#39;t tried combining them into one merged dataset yet, but that is a great next step. A single model that handles WASH, malaria and poverty together with Nigerian language support built in would be really powerful.<br>On general healthcare benchmarks, I haven&#39;t run these against standard ones like MedQA or PubMedQA. They were fine-tuned narrowly on Nigerian DHS survey data and the Adaption win rate evals, not on broad medical knowledge, so I would expect them to underperform a general clinical model on textbook medical questions while doing better on Nigeria specific public health framing. That is actually something I would like to test properly. Would be useful to know how much general capability the LoRA adapters retain versus how narrowly they specialized on the Nigerian context</p>
+          <blockquote>These are so cool! I&#39;m curious how these tuned models perform on general healthcare benchmarks too. Did you combine these datasets in Adaption or on your own?</blockquote>
+          
+          
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/744592612073406525/9fa0731172fb3511cfd796610291e888.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>jiito</strong>
+            <time>2026/06/18 09:14</time>
+          </div>
+          <p>I’d be curious to see the results if you get around to it! Nice work.</p>
+          <blockquote>Thanks, Benjamin. Good question on both fronts.
+On combining datasets, I built each one separately on Adaption rather than merging them into a single training run. Each went through its own Adaptive Data pipeline with different recipes. For example the multilingual one used Localize instead of Translate since it already had Hausa, Yoruba and Igbo content, and the poverty one used House Special. I haven&#39;t tried combining them into one merged dataset yet, but that is a great next step. A single model that handles WASH, malaria and poverty together with Nigerian language support built in would be really powerful.
+On general healthcare benchmarks, I haven&#39;t run these against standard ones like MedQA or PubMedQA. They were fine-tuned narrowly on Nigerian DHS survey data and the Adaption win rate evals, not on broad medical knowledge, so I would expect them to underperform a general clinical model on textbook medical questions while doing better on Nigeria specific public health framing. That is actually something I would like to test properly. Would be useful to know how much general capability the LoRA adapters retain versus how narrowly they specialized on the Nigerian context</blockquote>
+          
+          
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/926387849903869952/f2f82d6ae4165256c3e341e88cfc5dfa.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>Asad Ullah Dogar</strong>
+            <time>2026/06/18 20:37</time>
+          </div>
+          <p>Submission for the AutoScientist Challenge (Healthcare Category)<br><br>Project Title: gemma-3-4b-it-neglected-tropical-diseases<br><br>The Problem Solved:<br>Medical data in off-grid or rural clinics is rarely clean or structured. It typically consists of a volatile mix of unparsed environmental telemetry, synthetic sensor errors, and code-mixed triage notes (e.g., mixing regional languages like Urdu with English clinical terms). Foundational LLMs frequently hallucinate or fail when processing this level of data noise.<br><br>The Solution:<br>I fine-tuned a parameter-efficient LoRA adapter using a sub-10B parameter architecture. The model is optimized to run completely offline on standard consumer hardware, enabling field clinicians to extract structured reasoning and verified diagnostic justifications without relying on a cloud connection to manage Neglected Tropical Diseases like Malaria, Dengue, Trachoma, and Buruli ulcer.<br><br>Key Benchmarks:<br><br>Data Usability: Lifted the baseline dataset alignment from a usability score of 2.0/10 (Grade E) up to 8.6/10 (Grade B), representing a 330% relative improvement.<br><br>Robustness: Achieved a 52% win rate against the 48% baseline foundational model when evaluated on highly noisy, adversarial clinical holdout contexts.<br><br>Links to Models and Datasets:<br><br>Hugging Face Model Hub:<br>https://huggingface.co/asadullahdogarr/gemma-3-4b-it-neglected-tropical-diseases<br><br>Hugging Face Dataset Hub:<br>https://huggingface.co/datasets/asadullahdogarr/adaption-neglected-tropical-diseases<br><br>Kaggle Model Hub:<br>https://www.kaggle.com/models/asadullahdogar/gemma-3-4b-it-neglected-tropical-diseases<br><br>Kaggle Dataset Hub:<br>https://www.kaggle.com/datasets/asadullahdogar/neglected-tropical-diseases</p>
+          
+          
+          <div class="embed"><strong>asadullahdogarr/gemma-3-4b-it-neglected-tropical-diseases · Huggin...</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>asadullahdogarr/adaption-neglected-tropical-diseases · Datasets at...</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>Asad Ullah Dogar | gemma-3-4b-it-neglected-tropical-diseases | Kaggle</strong><p>Edge-deployable LoRA adapter for unstructured Neglected Tropical Disease triage, multilingual parsing, and clinical data structuring.</p></div><div class="embed"><strong>neglected_tropical_diseases</strong><p>Adversarial, multilingual clinical dataset for training edge-deployable.</p></div>
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/670460538249150464/b2c9867c24aaaa8f49f5d44361eaa3e8.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>sueshi</strong>
+            <time>2026/06/19 00:57</time>
+          </div>
+          <p>Marketing Copywriting Mixtral Model ⋆ AutoScientist Challenge ⋆ Marketing Category<br><br>Hi everyone! I&#39;d love to share **Marketing-Mixtral-8x7B**, a fine-tuned Mixtral-8x7B-Instruct-v0.1 for marketing copy generation across five real tasks: ad copy, email  campaigns, product descriptions, brand voice rewriting, and campaign data insights.<br><br>**Motivation:** Most available models are either too complicated for non-technical marketers to work with, or too generic to serve a specific brand. I curated this dataset to change that! Leveraging AutoScientist&#39;s research power, I am able build a marketing assistant tool that brings frontier AI closer to the marketing community.<br><br>Results:<br>✦ Model Win rate: 20% → 80%  (+300% relative improvement) 🎉 <br>✦ Adaptive Data: quality score 6 → 9.2 (+53.3% relative improvement)<br>✦ Dataset grade: C → B<br>✦ Percentile 14.1 → 34.1<br><br>Learning: AutoScientist&#39;s row augmentation consistently hurt win rate. Every expanded dataset version (8,000 to 12,000 rows) underperformed the hand-curated 4,300-row version. For marketing task-specific fine-tuning, curation beats augmentation.<br><br>Submissions:<br>Kaggle Model: https://www.kaggle.com/models/suehuynh/marketing-mixtral-8x7b<br>HuggingFace Model: https://huggingface.co/suehuynh/Marketing-Mixtral-8x7B<br><br><br>Category: Marketing ♡ Part 1 Submission by Sue Huynh<br>Powered by Adaptive Data + AutoScientist by Adaption Labs</p>
+          
+          <div class="attachments"><a href="https://cdn.discordapp.com/attachments/1514332406138802246/1517249323954602134/train_eval_v5.png?ex=6a40cccb&amp;is=6a3f7b4b&amp;hm=1f0fc3a500bfa06dfe1b4974d986c2afd75e96f050f0cf482029d7d27a87bd60&amp;">train_eval_v5.png</a><br><a href="https://cdn.discordapp.com/attachments/1514332406138802246/1517249324361187409/winrate_v5.png?ex=6a40cccc&amp;is=6a3f7b4c&amp;hm=778cc1785f2f892bde306f90b58a52c40816f6e4cfc3979d27480ee12dc4f662&amp;">winrate_v5.png</a></div>
+          
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/871900142930886719/a34f58960c03583cf40f0e252e48498c.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>Mabera</strong>
+            <time>2026/06/20 19:53</time>
+          </div>
+          <p>🌍 Africa Development Risk Index Model — AutoScientist Challenge 2026 · Marketing Category<br>Fine-tuned Gemma 3 1B on a product positioning dataset using AutoScientist. This one&#39;s different from my earlier submissions, it&#39;s a product pitch, not just a domain dataset.<br>The idea: combine three models already built in this challenge, the Nigeria WASH Risk Model, Nigeria Malaria Health Model, Nigeria Poverty Prediction Model and Africa Environmental Law Model, into one composite Africa Development Risk Index covering Health Risk, Economic Risk and Legal Complexity in a single score per state or country.<br>Results:<br><br>→ Adaptive Data: quality score 6.0 → 9.0 (+50.0% relative improvement)<br><br>→ Dataset grade: C → A · percentile 7.5 → 33.0<br><br>→ Win rate: 57% adapted vs 43% base model<br><br>→ House Special + Reasoning Traces + Hallucination mitigation<br><br>→ Languages: English, Hausa, Yoruba, French<br>What makes this different:<br><br>NGOs, investors, governments and startups working in Africa usually consult fragmented, siloed data, health ministries, finance ministries, environmental regulators, with no single connected view. This dataset documents how 8 real audiences, NGO directors, impact investors, government analysts, compliance officers, researchers, founders, journalists and microfinance institutions, would actually use a unified score in practice.<br>You can try the live composite calculator now, pick any Nigerian state and African country and get an instant Health + Economic + Legal Complexity score.<br>Artifacts (all public):<br><br>🤗 Model — https://huggingface.co/mabera/africa-development-risk-index-model<br><br>📊 Dataset HF — https://huggingface.co/datasets/mabera/africa-development-risk-index-dataset<br><br>📦 Dataset Kaggle — https://www.kaggle.com/datasets/yunusahusseinadeiza/africa-development-risk-index-marketing-dataset<br><br>🚀 Live demo — https://huggingface.co/spaces/mabera/nigeria-health-ai-demo<br>This is my 6th submission, and it&#39;s built on top of the previous five rather than starting from scratch.<br>Category: Marketing · Part 1 submission<br><br>— Hussein Adeiza (@Mabera) · Licensed Environmental Health Officer, Abuja Nigeria 🇳🇬<br>Powered by Adaptive Data — Adaption Labs 🙏</p>
+          
+          
+          <div class="embed"><strong>mabera/africa-development-risk-index-model · Hugging Face</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>mabera/africa-development-risk-index-dataset · Datasets at Hugging...</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>Africa Development Risk Index Marketing Dataset</strong><p>Product positioning Q&amp;A for a cross-domain Africa risk index across 8 audiences</p></div><div class="embed"><strong>Nigeria Health Ai Demo - a Hugging Face Space by mabera</strong><p>This app lets you enter simple numbers (like water access, sanitation rates, ITN coverage, or state name) and instantly get a risk score and clear advice for child diarrhea, malaria or poverty. You...</p></div>
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/871900142930886719/a34f58960c03583cf40f0e252e48498c.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>Mabera</strong>
+            <time>2026/06/20 19:54</time>
+          </div>
+          <p></p>
+          
+          <div class="attachments"><a href="https://cdn.discordapp.com/attachments/1514332406138802246/1517898029473075341/image.png?ex=6a4085f3&amp;is=6a3f3473&amp;hm=4bb1a382bd31146b8ff788ef73a33c652df9c4c63c797d80bb05e35a8bd799ae&amp;">image.png</a></div>
+          
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/1302941262457864254/6bf3a04162173b76e5b5e0df4a2c90ac.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>DAN 💀</strong>
+            <time>2026/06/20 21:19</time>
+          </div>
+          <p>**Marketing Strategy — Dataset Overview**<br><br>- Dataset name: `Marketing strategy`. Contains prompt-completion pairs of professional writing across marketing, branding, technical communication, and journalism.<br>- Shows how to adapt tone, style, and structure for different audiences. Covers executive emails, brand guides, feature articles, and press releases.<br>- Dataset size: 9 rows. Average prompt length 60.11 words, average completion length 534 words.<br>- Dataset ID: `cdc9b410-f7eb-4791-ad0b-bd40674cbf4f`.<br><br>---<br><br>**After Adaptation**<br><br>- Quality score rose from **9.0 to 9.7**, a 7.8% relative improvement.<br>- Grade held at **A** both before and after. The dataset started strong and was refined further.<br>- Percentile jumped from **33.0 to 57.7**, moving the model from the lower third to above the median.<br>- Win Rates show the largest swing  ,base scored **8**, adapted scored **92**.<br>- Trained model saved as `adaption_llama_3_3_70b_instru_marketing_strategy_d07d6287`. Weights export and AutoScientist Config are available.<br>- Loss curve shows steady convergence over ~150 steps. Training and validation loss track closely, indicating minimal overfitting.<br>- Learning Rate followed a standard warm-up-then-decay schedule. It peaked early and tapered smoothly to near-zero.<br>- Gradient Norm spiked sharply in the first ~20 steps, then a smaller spike near step 60. It stabilized into a low, steady range afterward.<br><br>https://www.kaggle.com/datasets/muhammadazfarhashmi/adaption-marketing-strategy<br><br>https://huggingface.co/datasets/Azfarhashmi/adaption-marketing-strategy<br><br>https://adaptionlabs.ai/app/dataset/cdc9b410-f7eb-4791-ad0b-bd40674cbf4f?tab=measure</p>
+          
+          
+          <div class="embed"><strong>Marketing strategy</strong><p>Writingedition_marketing</p></div><div class="embed"><strong>Azfarhashmi/adaption-marketing-strategy · Datasets at Hugging Face</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>Adaption App</strong><p>Adaption is a private workspace for adaptive data and AI workflows. Sign in to continue.</p></div>
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/871900142930886719/a34f58960c03583cf40f0e252e48498c.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>Mabera</strong>
+            <time>2026/06/21 10:41</time>
+          </div>
+          <p>🦠 Nigeria Outbreak Analysis Model — AutoScientist Challenge 2026 · Healthcare Category<br>Fine-tuned gpt-oss-20b on a structurally different dataset format using AutoScientist, instead of question-and-answer pairs, this model takes raw weekly epidemiological surveillance indicators as input and produces structured analytical interpretation as output, the kind of reasoning a surveillance epidemiologist would write reviewing a situation report.<br>Results:<br><br>→ Adaptive Data: quality score 7.0 → 9.4 (+34.3% relative improvement)<br><br>→ Dataset grade: B → A · percentile 10.8 → 33.0<br><br>→ Win rate: 54% adapted vs 46% base model<br><br>→ House Special + Reasoning Traces + Hallucination mitigation<br><br>→ Languages: English, Hausa, Yoruba<br>What makes this different:<br><br>Built on real, currently active surveillance data, Nigeria&#39;s 2026 Lassa fever outbreak, with every figure cited to official NCDC Situation Reports or corroborating WHO, NETEC and Nigerian news coverage of NCDC&#39;s own statistics. The key finding: 2026&#39;s case fatality rate has been consistently higher than the same week in 2025 across every available comparison. All training data and outputs are constrained to stay within what the cited source data actually supports, no speculative medical claims, given this describes a real outbreak with real fatalities.<br>You can see the interpretation pattern live, three real cited reporting weeks, raw stats in, structured analysis out.<br>Artifacts (all public):<br><br>🤗 Model — https://huggingface.co/mabera/nigeria-outbreak-analysis-model<br><br>📊 Dataset HF — https://huggingface.co/datasets/mabera/nigeria-lassa-fever-surveillance-dataset<br><br>📦 Dataset Kaggle — https://www.kaggle.com/datasets/yunusahusseinadeiza/nigeria-lassa-fever-situation-report-interpreter<br><br>🚀 Live demo — https://huggingface.co/spaces/mabera/nigeria-health-ai-demo<br>This is my 7th submission, and the first one built in a raw-data-in, expert-interpretation-out format rather than question-and-answer.<br>Category: Healthcare · Part 1 submission<br><br>— Hussein Adeiza (@Mabera) · Licensed Environmental Health Officer, Abuja Nigeria 🇳🇬<br>Powered by Adaptive Data — Adaption Labs 🙏</p>
+          
+          <div class="attachments"><a href="https://cdn.discordapp.com/attachments/1514332406138802246/1518121075894911136/Screenshot_2026-06-21_055747.png?ex=6a40aced&amp;is=6a3f5b6d&amp;hm=b7cc6a9efbc0c7d6f8a5ab52a403912485937c4ae0ca6ce94bfd7886d0e4d0fe&amp;">Screenshot_2026-06-21_055747.png</a><br><a href="https://cdn.discordapp.com/attachments/1514332406138802246/1518121076369002607/lassa_fever_analysis_cover.png?ex=6a40aced&amp;is=6a3f5b6d&amp;hm=f196346b3a9f785638961bc9ab5b69f1e23f7ddfd0266c6278028c4b3b7b3e48&amp;">lassa_fever_analysis_cover.png</a><br><a href="https://cdn.discordapp.com/attachments/1514332406138802246/1518121076649889793/Screenshot_2026-06-21_060943.png?ex=6a40aced&amp;is=6a3f5b6d&amp;hm=1812e3196719e7478c72f732e7a66ce86e05f26974ce9d45017ff2cdbef1ef52&amp;">Screenshot_2026-06-21_060943.png</a></div>
+          <div class="embed"><strong>mabera/nigeria-outbreak-analysis-model · Hugging Face</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>mabera/nigeria-lassa-fever-surveillance-dataset · Datasets at Hugg...</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>Nigeria Lassa Fever Situation Report Interpreter</strong><p>Structured epidemiological interpretation from real NCDC weekly data</p></div><div class="embed"><strong>Nigeria Health Ai Demo - a Hugging Face Space by mabera</strong><p>Enter simple numbers about water, sanitation, mosquito‑net use, or select a Nigerian state, and the app will calculate health or poverty risk and give clear advice. You can also type a health or en...</p></div>
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/735368952003297330/1ba483c48237a3e1ff98c45149c89321.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>Vinod</strong>
+            <time>2026/06/21 20:21</time>
+          </div>
+          <p>Hey all 👋 <br>Sharing my Part 1 submission for the AutoScientist Challenge - marketing category.<br><br>**The approach**: a synthetic generator for marketing analytics QA that&#39;s verified by construction, the answers and the reasoning traces are exact by design rather than recovered after the fact. Thirteen reasoning types, six figure families,  everything gated by a validator before it scales. There&#39;s also an &quot;unanswerable -&gt; abstain&quot; class to train against producing numbers that aren&#39;t there.<br><br>Adapted Llama-3.2-3B hit an 88% win rate vs its base. <br><br>Artifacts:<br><br>📊 Dataset - https://huggingface.co/datasets/vinod-anbalagan/adaption-marketing-spend-revenue-qa<br><br>🤖 Model - https://huggingface.co/vinod-anbalagan/Llama-3.2-3B-marketing-spend-revenue-qa<br><br>✍️ Write-up - https://substack.com/@vinodanbalagan/note/p-202899233?utm_source=notes-share-action&amp;r=g5tza<br><br>Kaggle - https://www.kaggle.com/datasets/vinodanbalagan/adaption-marketing-spend-revenue-qa <br><br>Kaggle - https://www.kaggle.com/models/vinodanbalagan/llama-3-2-3b-marketing-spend-and-revenue-qa-lora<br><br>Really enjoying the challenge - thanks to Sara, Sudip &amp; the whole team. On to Part 2 (data-viz) 🚀</p>
+          
+          
+          <div class="embed"><strong>vinod-anbalagan/adaption-marketing-spend-revenue-qa · Datasets at ...</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>vinod-anbalagan/Llama-3.2-3B-marketing-spend-revenue-qa · Hugging ...</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>The Power to Invent Your Data</strong><p>What I learned building synthetic reasoning data for the AutoScientist Challenge.</p></div><div class="embed"><strong>marketing_spend_revenue_qa</strong><p>A synthetic, table-grounded question-answering dataset for marketing analytics</p></div><div class="embed"><strong>Vinod anbalagan | Llama-3.2-3B_Marketing Spend &amp; Revenue QA (LoRA) ...</strong><p>A LoRA adapter for meta-llama/Llama-3.2-3B-Instruct, fine-tuned for marketing-analytics question answering: reading values from marketing reports (spend, revenue, conversions, funnels), multi-step numeric reasoning over tables, and abstaining when a figur</p></div>
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/670460538249150464/b2c9867c24aaaa8f49f5d44361eaa3e8.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>sueshi</strong>
+            <time>2026/06/23 04:46</time>
+          </div>
+          <p>Marketing Copywriting Mixtral Model V2 ⋆ AutoScientist Challenge ⋆ Marketing Category<br><br>Hi everyone! I&#39;d love to share improved Marketing-Mixtral-8x7B-v2, a fine-tuned Mixtral-8x7B-Instruct-v0.1 for marketing copy generation across five real tasks: ad copy, email  campaigns, product descriptions, brand voice rewriting, and campaign data insights, trained on my extended 8K dataset!<br><br>Results:<br>✦ Win rate: 17% → 83% (+388% relative improvement) 🥹 <br><br>Learning: Quality and task balance enhance both data quality and model win rate. Adding reasoning traces confuses my model and lead to poor performance.<br><br>Submissions:<br>Kaggle Model: https://www.kaggle.com/models/suehuynh/marketing-mixtral-8x7b-v2<br>HuggingFace Model: https://huggingface.co/suehuynh/Marketing-Mixtral-8x7B-v2<br><br>Category: Marketing ♡ Part 1 Submission by Sue Huynh<br>Powered by Adaptive Data + AutoScientist by Adaption Labs</p>
+          
+          <div class="attachments"><a href="https://cdn.discordapp.com/attachments/1514332406138802246/1518756696183541760/Screenshot_2026-06-22_at_7.13.11_PM.png?ex=6a4059e5&amp;is=6a3f0865&amp;hm=608d04df2e6b28832d19848fc82c6fe06d10ad7fcc801a5cf886c52fcc3fd670&amp;">Screenshot_2026-06-22_at_7.13.11_PM.png</a><br><a href="https://cdn.discordapp.com/attachments/1514332406138802246/1518756696510566583/Screenshot_2026-06-22_at_7.12.59_PM.png?ex=6a4059e5&amp;is=6a3f0865&amp;hm=fc2b605799c21eed7414561f1686cd930fa55151be6ea4700ef8ce45f7847942&amp;">Screenshot_2026-06-22_at_7.12.59_PM.png</a></div>
+          <div class="embed"><strong>Sue Huynh | Marketing-Mixtral-8x7B-v2 | Kaggle</strong><p>Marketing-Mixtral-8x7B-v2 is a LoRA fine-tuned version of Mixtral-8x7B-Instruct-v0.1, adapted for marketing copy generation across five task types: ad/social copy, email marketing, product descriptions, brand voice rewriting, and campaign data insights.</p></div><div class="embed"><strong>suehuynh/Marketing-Mixtral-8x7B-v2 · Hugging Face</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div>
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/871900142930886719/a34f58960c03583cf40f0e252e48498c.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>Mabera</strong>
+            <time>2026/06/23 06:37</time>
+          </div>
+          <p>🦺 Nigeria Occupational Health &amp; Safety Law Model — AutoScientist Challenge 2026 · Legal Category<br>Fine-tuned gpt-oss-120b on Nigeria&#39;s occupational safety legal framework using AutoScientist.<br>Results:<br><br>→ Adaptive Data: quality score 7.0 → 7.9 (+12.9% relative improvement)<br><br>→ Dataset grade: C → B · percentile 8.4 → 15.3<br><br>→ Win rate: 49% adapted vs 51% base model<br><br>→ House Special + Reasoning Traces + Hallucination mitigation<br><br>→ Languages: English, Hausa, Yoruba<br>Honest finding: unlike my other submissions, this adapter did not clearly outperform the base model on the official win rate, landing close to a coin flip. A likely factor is the dataset&#39;s small size (10 rows) and the imbalance between short prompts and long completions, which may have given the adapter too little signal relative to an already capable 120B parameter base model. Sharing this transparently rather than only highlighting stronger results elsewhere in the challenge.<br>Artifacts (all public):<br><br>🤗 Model — https://huggingface.co/mabera/nigeria-occupational-health-law-model<br><br>📊 Dataset HF — https://huggingface.co/datasets/mabera/nigeria-occupational-health-law-dataset<br><br>📦 Dataset Kaggle — https://www.kaggle.com/datasets/yunusahusseinadeiza/nigeria-occupational-health-safety-law-dataset<br><br>🚀 Live demo — https://huggingface.co/spaces/mabera/nigeria-health-ai-demo<br>This is my 8th submission, second in the Legal category alongside the Africa Environmental Law model.<br>Category: Legal · Part 1 submission<br><br>— Hussein Adeiza (@Mabera) · Licensed Environmental Health Officer, Abuja Nigeria 🇳🇬<br>Powered by Adaptive Data — Adaption Labs 🙏</p>
+          
+          
+          <div class="embed"><strong>mabera/nigeria-occupational-health-law-model · Hugging Face</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>mabera/nigeria-occupational-health-law-dataset · Datasets at Huggi...</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>Nigeria Occupational Health Safety Law Dataset</strong><p>Factories Act, ECA 2010 and NSITF compliance Q&amp;A, cited and sourced</p></div><div class="embed"><strong>Nigeria Health Ai Demo - a Hugging Face Space by mabera</strong><p>Enter simple numbers about water, sanitation, mosquito‑net use, or select a Nigerian state, and the app will calculate health or poverty risk and give clear advice. You can also type a health or en...</p></div>
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/871900142930886719/a34f58960c03583cf40f0e252e48498c.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>Mabera</strong>
+            <time>2026/06/23 06:44</time>
+          </div>
+          <p>Built a small standalone eval Space, separate from my main submissions, stress-testing claim verification on African environmental law.<br>13 real claims grounded in my Legal category dataset, 5 true, 5 false, 3 genuinely unverifiable. A simple keyword-overlap verifier got 6 of 13 correct (46.2%), and the failure pattern is the actual finding: it got every TRUE claim right but every FALSE claim wrong, always defaulting to TRUE.<br>The reason is structural. Claims like &quot;Rwanda has no EIA requirements&quot; share almost all the same vocabulary as the true statement &quot;Rwanda has EIA requirements&quot;, same country, same law, same nouns, just inverted by one negation word. Surface-level matching can&#39;t detect that inversion. A verification layer built only on lexical overlap is systematically blind to the most dangerous category of misinformation, a confidently worded false claim using all the right vocabulary.<br>@jiito, this is a smaller, different angle from the general-capability question you asked earlier, still working on that one properly, but wanted to share this honest finding now since it surfaced cleanly.<br>🚀 Eval Space: https://huggingface.co/spaces/mabera/africa-law-claim-verifier-eval<br>Not the official challenge metric, a complementary analysis on top of my Legal category submission.<br>Powered by Adaptive Data — Adaption Labs 🙏</p>
+          <blockquote>I’d be curious to see the results if you get around to it! Nice work.</blockquote>
+          <div class="attachments"><a href="https://cdn.discordapp.com/attachments/1514332406138802246/1518786349241466981/image.png?ex=6a407583&amp;is=6a3f2403&amp;hm=fc8b5fcb155f310bc9b7b6eeeaff5bd2ffe654e05641fbc7abedfecbe3e20162&amp;">image.png</a></div>
+          <div class="embed"><strong>Africa Law Claim Verifier Eval - a Hugging Face Space by mabera</strong><p>Honest eval Space testing claim verification on African envi</p></div>
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/871900142930886719/a34f58960c03583cf40f0e252e48498c.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>Mabera</strong>
+            <time>2026/06/23 11:58</time>
+          </div>
+          <p>Ran a calibration check on my WASH model, the one that won the Healthcare honorary award, stress-testing it against real DHS Nigeria outcomes from 2003 to 2024 rather than just synthetic demo inputs.<br>Result: the demo&#39;s risk formula achieved only 40% pairwise rank agreement (4/10) against actual recorded diarrhea prevalence across those 5 years, worse than chance.<br>The mechanism is clear, not random noise. Every single WASH input (water, sanitation, defecation, handwashing) improved from 2018 to 2024, so the formula&#39;s predicted risk correctly fell from 12.7 to 9.8. But actual diarrhea prevalence rose from 16.3% to 18.3% over that same period, the opposite direction. The formula has no way to capture whatever real-world factor, population growth, urbanization crowding, water source contamination not captured by simple &quot;access&quot; metrics, explains why outcomes worsened despite improving inputs.<br>This doesn&#39;t change the original training win rate (70% adapted vs 30% base, still the official metric), but it shows the simplified demo formula built for the interactive Space doesn&#39;t capture a dynamic the underlying training dataset itself documents. Now disclosed directly in the live demo&#39;s WASH tab rather than just presenting a clean result.<br>📊 Calibration data: https://huggingface.co/datasets/mabera/nigeria-wash-health-dataset<br><br>🚀 See it live: https://huggingface.co/spaces/mabera/nigeria-health-ai-demo<br>Sharing this as encouraged in the new FAQ, extra metrics being looked on favorably by judges.<br>Powered by Adaptive Data — Adaption Labs 🙏</p>
+          
+          
+          <div class="embed"><strong>mabera/nigeria-wash-health-dataset · Datasets at Hugging Face</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>Nigeria Health Ai Demo - a Hugging Face Space by mabera</strong><p>This app lets you enter simple percentages about water, sanitation, mosquito net use, or poverty indicators for a Nigerian state and instantly receives a risk level and practical recommendations. I...</p></div>
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/871900142930886719/a34f58960c03583cf40f0e252e48498c.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>Mabera</strong>
+            <time>2026/06/24 03:41</time>
+          </div>
+          <p>🔥 Nigeria Gas Flaring Analysis Model — AutoScientist Challenge 2026 · Legal Category<br>Fine-tuned Gemma 3 1B on real NOSDRA gas flare report data using AutoScientist, in the same raw-stats-in, expert-interpretation-out format that earned Grade A on my earlier Outbreak Analysis submission.<br>Results:<br><br>→ Adaptive Data: quality score 7.0 → 9.3 (+32.9% relative improvement)<br><br>→ Dataset grade: B → A · percentile 10.8 → 33.0<br><br>→ Win rate: 52% adapted vs 48% base model<br><br>→ House Special + Reasoning Traces + Hallucination mitigation<br><br>→ Languages: English, Hausa, Yoruba<br>What makes this different:<br><br>Built on real, currently relevant environmental degradation data, Nigeria&#39;s gas flaring, with every figure cited to official NOSDRA reports or corroborating Nigerian business and environmental news. Key finding: flaring reversed for three consecutive years, reaching a five-year high in 2025, directly contradicting progress toward the government&#39;s own Decade of Gas target at its halfway mark. The data also surfaces a structural concern, penalties tracking flared volume rather than deterring it, and 32,300 GWh of lost electricity potential against a backdrop of chronic domestic gas supply shortfalls.<br>You can see the interpretation pattern live, three real cited reporting periods, raw stats in, structured analysis out.<br>Artifacts (all public):<br><br>🤗 Model — https://huggingface.co/mabera/nigeria-gas-flaring-analysis-model<br><br>📊 Dataset HF — https://huggingface.co/datasets/mabera/nigeria-gas-flaring-dataset<br><br>📦 Dataset Kaggle — https://www.kaggle.com/datasets/yunusahusseinadeiza/nigeria-gas-flaring-environmental-interpreter<br><br>🚀 Live demo — https://huggingface.co/spaces/mabera/nigeria-health-ai-demo<br>This is my 9th submission, third in the Legal category, alongside Africa Environmental Law and Occupational Health &amp; Safety Law.<br>Category: Legal · Part 1 submission<br><br>— Hussein Adeiza (@Mabera) · Licensed Environmental Health Officer, Abuja Nigeria 🇳🇬<br>Powered by Adaptive Data — Adaption Labs 🙏</p>
+          
+          
+          <div class="embed"><strong>mabera/nigeria-gas-flaring-analysis-model · Hugging Face</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>mabera/nigeria-gas-flaring-dataset · Datasets at Hugging Face</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>Nigeria Gas Flaring Environmental Interpreter</strong><p>Raw NOSDRA gas flaring stats interpreted with expert environmental analysis</p></div><div class="embed"><strong>Nigeria Health Ai Demo - a Hugging Face Space by mabera</strong><p>This app lets you enter simple percentages about water, sanitation, mosquito net use, or poverty indicators for a Nigerian state and instantly receives a risk level and practical recommendations. I...</p></div>
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/971702032887062528/7dfa76119a45a5505b007b66c1060f01.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>nabajyoti7</strong>
+            <time>2026/06/25 14:38</time>
+          </div>
+          <p>Kiswahili AI - Swahili Instruction-Tuning Dataset <br>⋆ AutoScientist Challenge<br>⋆ Language Category<br><br>A curated instruction-tuning dataset of ~52K Swahili examples across four real sources: general instruction (FineTome-20k-sw), extractive QA (KenSwQuAD), code conversations (Code-170k-swahili), and raw text conversions (Swahili-Corpus-Dataset).<br><br>Motivation: Swahili has over 100 million speakers across East Africa, yet current LLMs show a 28–45% performance gap vs English. I built this to close that gap. Using AutoScientist, I created a Swahili assistant that brings frontier AI to one of Africa&#39;s most widely spoken languages.<br><br>Results: <br>✦ Adaptive Data: quality score 6.9 → 25.6 percentile (+62% relative improvement) <br>✦ Dataset grade: D → B<br>✦ Win rate: 27% → 73% (+170% relative improvement)<br><br>Learning: Low-resource languages have the biggest gains. With a weaker baseline (27%), even modest quality improvements (+62%) produce massive relative gains (+170%). The language category rewards picking an underserved language over a crowded domain.<br><br>Submissions: <br>HF Model: https://huggingface.co/NabajyotiPathak/kiswahali-ai <br>HF Dataset: https://huggingface.co/datasets/NabajyotiPathak/kiswahili-ai-blended <br>Kaggle Dataset: https://www.kaggle.com/datasets/nabajyotipathak/kiswahili-ai-blended <br>Kaggle Model: https://www.kaggle.com/models/nabajyotipathak/kiswahili-ai-blended <br>GitHub: https://github.com/ThatDawg/kiswahili-ai</p>
+          
+          
+          
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/embed/avatars/2.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>Mansi</strong>
+            <time>2026/06/25 19:12</time>
+          </div>
+          <p>**वैद्या — Rural India Medical Dialect Intelligence Dataset ⋆ AutoScientist Challenge ⋆ Healthcare Category**<br>Hi everyone, I built the world&#39;s first dialectal medical symptom dataset for rural India — capturing how 500 million underserved Indians actually describe illness in their local dialects, mapped to standardized medical terminology with triage decisions and ASHA worker protocols.<br>The dataset covers 10 Indian languages including Kashmiri and Assamese — languages with zero prior medical AI representation — across 4 severity levels: LOW (home remedy), MEDIUM (PHC visit), HIGH (ASHA worker), EMERGENCY (108 ambulance).<br><br>Results:<br>✦ Adaptive Data: quality score 6.0 → 9.6 (+60% relative improvement)<br>✦ Dataset grade: C → A<br>✦ Percentile 12.2 → 57.7<br>✦ Win rate: 29% → 71% (+144% relative improvement)<br><br>What makes this different:<br>Almost no medical AI dataset captures how rural Indians describe symptoms in their own dialects. &quot;डोळे जड होणे&quot; means dizziness in Vidarbha Marathi. Every row was validated against real dialectal usage, grounded in how patients actually speak — not translated from English medical literature.<br>Learning:<br>Hallucination mitigation was the single most impactful recipe for medical data — wrong medical advice is dangerous, so filtering hallucinations dramatically improved both grade and win rate. Prompt metadata injection adding dialect, language, and severity context helped the model understand regional variation significantly. The training loss curve converged smoothly from 1.45 to 0.85, with gradient norm stabilizing after step 12 — indicating clean, well-structured data.<br>Demonstration : <br>🔗 www.linkedin.com/in/mansi-jadhav-770734367<br>kaggle Dataset : <br>https://www.kaggle.com/datasets/mansijad/adaption-india-medical-triage-safety<br>https://www.kaggle.com/datasets/mansijad/adaption-vaidya-rural-symptoms<br>https://www.kaggle.com/datasets/mansijad/adaption-asha-emergency-protocols<br>https://www.kaggle.com/datasets/mansijad/adaption-indian-symptom-phrases</p>
+          
+          
+          <div class="embed"><strong>india_medical_triage_safety</strong></div><div class="embed"><strong>vaidya_rural_symptoms</strong></div><div class="embed"><strong>asha_emergency_protocols</strong></div><div class="embed"><strong>indian_symptom_phrases</strong></div>
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/embed/avatars/2.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>Mansi</strong>
+            <time>2026/06/25 19:12</time>
+          </div>
+          <p>Hugging Face Dataset Links :<br>https://huggingface.co/datasets/jadhavmanasi70/adaption-indian-symptom-phrases<br>https://huggingface.co/datasets/jadhavmanasi70/adaption-india-medical-triage-safety<br>https://huggingface.co/datasets/jadhavmanasi70/adaption-asha-emergency-protocolshttps://huggingface.co/datasets/jadhavmanasi70/adaption-vaidya-rural-symptoms<br>India&#39;s 1.4 million ASHA workers — Accredited Social Health Activists — are the backbone of rural healthcare. They are women from the same villages they serve, trained by the government to be the first point of contact between a rural family and the healthcare system. They accompany pregnant women to hospitals, identify malnourished children, refer tuberculosis patients to treatment, and walk kilometres in the dark to reach a family in crisis.<br>496 million rural Indians deserve healthcare AI that speaks their language. This dataset is the foundation that makes that possible<br>**Build under Hackindia track  - Autoscientist challenge**</p>
+          
+          
+          <div class="embed"><strong>jadhavmanasi70/adaption-indian-symptom-phrases · Datasets at Huggi...</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>jadhavmanasi70/adaption-india-medical-triage-safety · Datasets at ...</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div>
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/1209486716696531045/fee9c7778cb3288570abb725eb6d803c.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>K𝖆𝖗𝖙𝖍𝖎𝖐 R V</strong>
+            <time>2026/06/27 10:33</time>
+          </div>
+          <p>https://huggingface.co/Karthikrv/Legal-Document-Simplifier-Llama4</p>
+          
+          
+          <div class="embed"><strong>Karthikrv/Legal-Document-Simplifier-Llama4 · Hugging Face</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div>
+          
+        </div>
+      </article><article class="message">
+        <img class="avatar" src="https://cdn.discordapp.com/avatars/871900142930886719/a34f58960c03583cf40f0e252e48498c.png" alt="">
+        <div class="body">
+          <div class="meta">
+            <strong>Mabera</strong>
+            <time>2026/06/27 13:43</time>
+          </div>
+          <p>🏜️ Nigeria Desertification Analysis Model — AutoScientist Challenge 2026 · Healthcare Category<br>Fine-tuned Llama 3.3 70B on desertification stats from Nigeria&#39;s 11 frontline Sahel-bordering states, same raw-stats-in, expert-interpretation-out format as my Outbreak and Gas Flaring submissions.<br>Results:<br><br>→ Quality: 7.0 → 9.2 (+31.4%, Grade B→A)<br><br>→ Win rate (on dataset): 73% adapted vs 27% base<br><br>→ General Win Rate (unseen Science tasks): 77% adapted vs 23% base<br><br>→ Languages: English, Hausa, Yoruba<br>First submission evaluated against the new General Win Rate feature. Scored higher on unseen tasks (77%) than on training distribution (73%), a good sign against overfitting on a 5-row source dataset.<br>Honest disclosure: some expanded training rows included details (a tree species, a numeric estimate, a feedback-loop explanation) that don&#39;t trace to my original cited sources. Raised this at the June 25 Research Hour, confirmed as a known gap being addressed. Disclosed in the model card and live demo.<br>Key finding: Nigeria&#39;s frontline states saw 14x more deforestation than afforestation over 25 years, and desertification kept expanding even in good-rainfall years, suggesting drivers are decoupled from climate variability.<br>🤗 https://huggingface.co/mabera/nigeria-desertification-analysis-model<br><br>📊 https://huggingface.co/datasets/mabera/nigeria-desertification-dataset<br><br>🚀 https://huggingface.co/spaces/mabera/nigeria-health-ai-demo<br>10th submission, 3rd in Healthcare. — Hussein Adeiza (@Mabera) 🇳🇬<br>Powered by Adaptive Data — Adaption Labs 🙏</p>
+          
+          <div class="attachments"><a href="https://cdn.discordapp.com/attachments/1514332406138802246/1520341390012186624/image.png?ex=6a40d7c1&amp;is=6a3f8641&amp;hm=62a2f13ad94251cc14f61881c735d9d5e6f4eaedae08f3bb9f2fbf2b28cef04f&amp;">image.png</a><br><a href="https://cdn.discordapp.com/attachments/1514332406138802246/1520341390268301322/image.png?ex=6a40d7c2&amp;is=6a3f8642&amp;hm=9feb48cc31ab586c0c61aab65aa07400762254647c15dd1b96a152610e68b12c&amp;">image.png</a></div>
+          <div class="embed"><strong>mabera/nigeria-desertification-analysis-model · Hugging Face</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>mabera/nigeria-desertification-dataset · Datasets at Hugging Face</strong><p>We’re on a journey to advance and democratize artificial intelligence through open source and open science.</p></div><div class="embed"><strong>Nigeria Health Ai Demo - a Hugging Face Space by mabera</strong><p>You can enter data such as water and sanitation coverage, ITN use, or a Nigerian state’s poverty figures, and the app will calculate risk scores and give clear recommendations. It also answers heal...</p></div>
+          
+        </div>
+      </article></main>
+  </body>
+</html>
