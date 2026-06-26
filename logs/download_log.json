@@ -1,0 +1,75 @@
+[
+  {
+    "name": "TyDi QA (Telugu)",
+    "status": "already_downloaded",
+    "timestamp": "2026-06-25T23:48:11.617420"
+  },
+  {
+    "name": "IndicQA (Telugu)",
+    "status": "failed",
+    "error": "Dataset scripts are no longer supported, but found IndicQA.py",
+    "timestamp": "2026-06-25T23:48:12.558195"
+  },
+  {
+    "name": "Telugu Alpaca Cleaned",
+    "status": "success",
+    "rows": 28910,
+    "path": "c:\\Users\\golla\\Documents\\Projects\\adaptionlab hackathon\\datasets\\Telugu_Alpaca_Cleaned\\data.jsonl",
+    "timestamp": "2026-06-25T23:48:18.345351"
+  },
+  {
+    "name": "Aya Telugu News Articles",
+    "status": "success",
+    "rows": 15000,
+    "path": "c:\\Users\\golla\\Documents\\Projects\\adaptionlab hackathon\\datasets\\Aya_Telugu_News_Articles\\data.jsonl",
+    "timestamp": "2026-06-25T23:48:22.076458"
+  },
+  {
+    "name": "Aya Telugu Poems",
+    "status": "success",
+    "rows": 5115,
+    "path": "c:\\Users\\golla\\Documents\\Projects\\adaptionlab hackathon\\datasets\\Aya_Telugu_Poems\\data.jsonl",
+    "timestamp": "2026-06-25T23:48:25.927496"
+  },
+  {
+    "name": "Dolci SFT Telugu",
+    "status": "success",
+    "rows": 9103,
+    "path": "c:\\Users\\golla\\Documents\\Projects\\adaptionlab hackathon\\datasets\\Dolci_SFT_Telugu\\data.jsonl",
+    "timestamp": "2026-06-25T23:48:31.306012"
+  },
+  {
+    "name": "Telugu News Summarization",
+    "status": "success",
+    "rows": 5000,
+    "path": "c:\\Users\\golla\\Documents\\Projects\\adaptionlab hackathon\\datasets\\Telugu_News_Summarization\\data.jsonl",
+    "timestamp": "2026-06-25T23:48:34.784765"
+  },
+  {
+    "name": "Samanantar EN-TE (Sample)",
+    "status": "already_downloaded",
+    "timestamp": "2026-06-25T23:48:34.785174"
+  },
+  {
+    "name": "FLORES-101 (Telugu)",
+    "status": "failed",
+    "error": "Dataset 'facebook/flores' is a gated dataset on the Hub. Visit the dataset page at https://huggingface.co/datasets/facebook/flores to ask for access.",
+    "timestamp": "2026-06-25T23:48:36.064709"
+  },
+  {
+    "name": "Alpaca (for Telugu Translation)",
+    "status": "already_downloaded",
+    "timestamp": "2026-06-25T23:48:36.065235"
+  },
+  {
+    "name": "Dolly 15K (for Telugu Translation)",
+    "status": "already_downloaded",
+    "timestamp": "2026-06-25T23:48:36.065591"
+  },
+  {
+    "name": "IndicGenBench (Telugu)",
+    "status": "failed",
+    "error": "Dataset 'ai4bharat/IndicGenBench' doesn't exist on the Hub or cannot be accessed.",
+    "timestamp": "2026-06-25T23:48:36.704375"
+  }
+]
