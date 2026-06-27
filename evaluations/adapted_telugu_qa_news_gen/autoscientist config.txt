@@ -1,0 +1,29 @@
+{
+  "finetune_job_id": "c3b9af1c-a3b8-4b92-b56b-19ff77d2bced",
+  "training_experiment_id": "a43dd2d0-c266-4254-bce3-448516b82454",
+  "original_model_name": "openai/gpt-oss-20b",
+  "trained_model_name": "adaption_telugu_qa_news_gen",
+  "training_method": "sft",
+  "training_type": "lora",
+  "data_format": "chat",
+  "hyperparams": {
+    "lora": true,
+    "lora_r": 2,
+    "n_evals": 5,
+    "n_epochs": 1,
+    "batch_size": "max",
+    "lora_alpha": 4,
+    "lora_dropout": 0,
+    "min_lr_ratio": 0.1,
+    "warmup_ratio": 0.05,
+    "weight_decay": 0.02,
+    "learning_rate": 0.0001,
+    "max_grad_norm": 1,
+    "base_model_size": "20B",
+    "train_on_inputs": false,
+    "training_method": "sft",
+    "lr_scheduler_type": "cosine",
+    "scheduler_num_cycles": 0.5,
+    "lora_trainable_modules": "q_proj,v_proj"
+  }
+}
