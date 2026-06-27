@@ -1,0 +1,29 @@
+{
+  "finetune_job_id": "ec713d01-a587-476f-bceb-a3f5308d9f45",
+  "training_experiment_id": "89501393-a5e1-42dd-8b94-3f416595869b",
+  "original_model_name": "openai/gpt-oss-120b",
+  "trained_model_name": "adaption_english_to_telugu_translatio",
+  "training_method": "sft",
+  "training_type": "lora",
+  "data_format": "chat",
+  "hyperparams": {
+    "lora": true,
+    "lora_r": 8,
+    "n_evals": 5,
+    "n_epochs": 1,
+    "batch_size": "max",
+    "lora_alpha": 8,
+    "lora_dropout": 0,
+    "min_lr_ratio": 0.1,
+    "warmup_ratio": 0.1,
+    "weight_decay": 0,
+    "learning_rate": 0.0001,
+    "max_grad_norm": 2,
+    "base_model_size": "120B",
+    "train_on_inputs": false,
+    "training_method": "sft",
+    "lr_scheduler_type": "cosine",
+    "scheduler_num_cycles": 0.5,
+    "lora_trainable_modules": "q_proj,v_proj"
+  }
+}
