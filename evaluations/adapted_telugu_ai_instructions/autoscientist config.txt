@@ -1,0 +1,29 @@
+{
+  "finetune_job_id": "6940390d-0986-4c6d-9db3-1d37d5009cc4",
+  "training_experiment_id": "c5e0ba60-07a1-43e1-81f7-2d87f7240631",
+  "original_model_name": "google/gemma-4-31B-it",
+  "trained_model_name": "adaption_telugu_ai_instructions",
+  "training_method": "sft",
+  "training_type": "lora",
+  "data_format": "chat",
+  "hyperparams": {
+    "lora": true,
+    "lora_r": 16,
+    "n_evals": 5,
+    "n_epochs": 3,
+    "batch_size": "max",
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "min_lr_ratio": 0.1,
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.01,
+    "learning_rate": 0.00001,
+    "max_grad_norm": 1,
+    "base_model_size": "31B",
+    "train_on_inputs": false,
+    "training_method": "sft",
+    "lr_scheduler_type": "cosine",
+    "scheduler_num_cycles": 0.5,
+    "lora_trainable_modules": "all-linear"
+  }
+}
