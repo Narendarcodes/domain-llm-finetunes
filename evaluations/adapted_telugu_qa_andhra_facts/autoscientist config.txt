@@ -1,0 +1,29 @@
+{
+  "finetune_job_id": "3194530d-9524-4952-812d-9dc42dde8328",
+  "training_experiment_id": "61e910e8-daa8-4496-ac8b-c447929b08b7",
+  "original_model_name": "openai/gpt-oss-120b",
+  "trained_model_name": "adaption_telugu_qa_andhra_facts",
+  "training_method": "sft",
+  "training_type": "lora",
+  "data_format": "chat",
+  "hyperparams": {
+    "lora": true,
+    "lora_r": 8,
+    "n_evals": 5,
+    "n_epochs": 1,
+    "batch_size": "max",
+    "lora_alpha": 8,
+    "lora_dropout": 0,
+    "min_lr_ratio": 0.1,
+    "warmup_ratio": 0.1,
+    "weight_decay": 0,
+    "learning_rate": 0.0001,
+    "max_grad_norm": 2,
+    "base_model_size": "120B",
+    "train_on_inputs": false,
+    "training_method": "sft",
+    "lr_scheduler_type": "cosine",
+    "scheduler_num_cycles": 0.5,
+    "lora_trainable_modules": "q_proj,v_proj"
+  }
+}
