@@ -1,0 +1,25 @@
+{
+  "finetune_job_id": "447205f3-b92f-43d5-b4c6-9faf42055934",
+  "training_experiment_id": "e6fb3f81-f61b-4b30-84f1-a0f1e8a02143",
+  "original_model_name": "google/gemma-4-31B-it",
+  "trained_model_name": "adaption_telugu_news_summaries",
+  "training_method": "sft",
+  "training_type": "full",
+  "data_format": "chat",
+  "hyperparams": {
+    "lora": false,
+    "n_evals": 5,
+    "n_epochs": 1,
+    "batch_size": "max",
+    "min_lr_ratio": 0.1,
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.05,
+    "learning_rate": 0.000003,
+    "max_grad_norm": 0.5,
+    "base_model_size": "31B",
+    "train_on_inputs": false,
+    "training_method": "sft",
+    "lr_scheduler_type": "linear",
+    "scheduler_num_cycles": 0.5
+  }
+}
