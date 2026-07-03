@@ -1,0 +1,202 @@
+{
+  "1": {
+    "Model_A_is": "Base",
+    "Model_B_is": "Finetuned"
+  },
+  "2": {
+    "Model_A_is": "Base",
+    "Model_B_is": "Finetuned"
+  },
+  "3": {
+    "Model_A_is": "Finetuned",
+    "Model_B_is": "Base"
+  },
+  "4": {
+    "Model_A_is": "Base",
+    "Model_B_is": "Finetuned"
+  },
+  "5": {
+    "Model_A_is": "Base",
+    "Model_B_is": "Finetuned"
+  },
+  "6": {
+    "Model_A_is": "Finetuned",
+    "Model_B_is": "Base"
+  },
+  "7": {
+    "Model_A_is": "Base",
+    "Model_B_is": "Finetuned"
+  },
+  "8": {
+    "Model_A_is": "Finetuned",
+    "Model_B_is": "Base"
+  },
+  "9": {
+    "Model_A_is": "Finetuned",
+    "Model_B_is": "Base"
+  },
+  "10": {
+    "Model_A_is": "Base",
+    "Model_B_is": "Finetuned"
+  },
+  "11": {
+    "Model_A_is": "Finetuned",
+    "Model_B_is": "Base"
+  },
+  "12": {
+    "Model_A_is": "Finetuned",
+    "Model_B_is": "Base"
+  },
+  "13": {
+    "Model_A_is": "Finetuned",
+    "Model_B_is": "Base"
+  },
+  "14": {
+    "Model_A_is": "Finetuned",
+    "Model_B_is": "Base"
+  },
+  "15": {
+    "Model_A_is": "Base",
+    "Model_B_is": "Finetuned"
+  },
+  "16": {
+    "Model_A_is": "Base",
+    "Model_B_is": "Finetuned"
+  },
+  "17": {
+    "Model_A_is": "Finetuned",
+    "Model_B_is": "Base"
+  },
+  "18": {
+    "Model_A_is": "Finetuned",
+    "Model_B_is": "Base"
+  },
+  "19": {
+    "Model_A_is": "Base",
+    "Model_B_is": "Finetuned"
+  },
+  "20": {
+    "Model_A_is": "Base",
+    "Model_B_is": "Finetuned"
+  },
+  "21": {
+    "Model_A_is": "Finetuned",
+    "Model_B_is": "Base"
+  },
+  "22": {
+    "Model_A_is": "Finetuned",
+    "Model_B_is": "Base"
+  },
+  "23": {
+    "Model_A_is": "Finetuned",
+    "Model_B_is": "Base"
+  },
+  "24": {
+    "Model_A_is": "Finetuned",
+    "Model_B_is": "Base"
+  },
+  "25": {
+    "Model_A_is": "Finetuned",
+    "Model_B_is": "Base"
+  },
+  "26": {
+    "Model_A_is": "Finetuned",
+    "Model_B_is": "Base"
+  },
+  "27": {
+    "Model_A_is": "Finetuned",
+    "Model_B_is": "Base"
+  },
+  "28": {
+    "Model_A_is": "Base",
+    "Model_B_is": "Finetuned"
+  },
+  "29": {
+    "Model_A_is": "Base",
+    "Model_B_is": "Finetuned"
+  },
+  "30": {
+    "Model_A_is": "Base",
+    "Model_B_is": "Finetuned"
+  },
+  "31": {
+    "Model_A_is": "Base",
+    "Model_B_is": "Finetuned"
+  },
+  "32": {
+    "Model_A_is": "Finetuned",
+    "Model_B_is": "Base"
+  },
+  "33": {
+    "Model_A_is": "Finetuned",
+    "Model_B_is": "Base"
+  },
+  "34": {
+    "Model_A_is": "Base",
+    "Model_B_is": "Finetuned"
+  },
+  "35": {
+    "Model_A_is": "Base",
+    "Model_B_is": "Finetuned"
+  },
+  "36": {
+    "Model_A_is": "Finetuned",
+    "Model_B_is": "Base"
+  },
+  "37": {
+    "Model_A_is": "Base",
+    "Model_B_is": "Finetuned"
+  },
+  "38": {
+    "Model_A_is": "Base",
+    "Model_B_is": "Finetuned"
+  },
+  "39": {
+    "Model_A_is": "Base",
+    "Model_B_is": "Finetuned"
+  },
+  "40": {
+    "Model_A_is": "Base",
+    "Model_B_is": "Finetuned"
+  },
+  "41": {
+    "Model_A_is": "Base",
+    "Model_B_is": "Finetuned"
+  },
+  "42": {
+    "Model_A_is": "Finetuned",
+    "Model_B_is": "Base"
+  },
+  "43": {
+    "Model_A_is": "Finetuned",
+    "Model_B_is": "Base"
+  },
+  "44": {
+    "Model_A_is": "Base",
+    "Model_B_is": "Finetuned"
+  },
+  "45": {
+    "Model_A_is": "Base",
+    "Model_B_is": "Finetuned"
+  },
+  "46": {
+    "Model_A_is": "Finetuned",
+    "Model_B_is": "Base"
+  },
+  "47": {
+    "Model_A_is": "Finetuned",
+    "Model_B_is": "Base"
+  },
+  "48": {
+    "Model_A_is": "Finetuned",
+    "Model_B_is": "Base"
+  },
+  "49": {
+    "Model_A_is": "Finetuned",
+    "Model_B_is": "Base"
+  },
+  "50": {
+    "Model_A_is": "Finetuned",
+    "Model_B_is": "Base"
+  }
+}
