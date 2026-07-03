@@ -1,0 +1,47 @@
+{
+  "TyDi QA (Telugu)": {
+    "raw_rows": 5563,
+    "converted_rows": 5563,
+    "task": "Question Answering"
+  },
+  "Telugu Alpaca Cleaned": {
+    "raw_rows": 28910,
+    "converted_rows": 28910,
+    "task": "Instruction Following"
+  },
+  "Aya Telugu News Articles": {
+    "raw_rows": 15000,
+    "converted_rows": 15000,
+    "task": "Question Answering"
+  },
+  "Aya Telugu Poems": {
+    "raw_rows": 5115,
+    "converted_rows": 5115,
+    "task": "Question Answering"
+  },
+  "Dolci SFT Telugu": {
+    "raw_rows": 9103,
+    "converted_rows": 9103,
+    "task": "Instruction Following"
+  },
+  "Telugu News Summarization": {
+    "raw_rows": 5000,
+    "converted_rows": 5000,
+    "task": "Summarization"
+  },
+  "Samanantar EN-TE (Sample)": {
+    "raw_rows": 5000,
+    "converted_rows": 5000,
+    "task": "Translation"
+  },
+  "Alpaca (for Telugu Translation)": {
+    "raw_rows": 15000,
+    "converted_rows": 14991,
+    "task": "Instruction Following"
+  },
+  "Dolly 15K (for Telugu Translation)": {
+    "raw_rows": 5000,
+    "converted_rows": 5000,
+    "task": "Instruction Following"
+  }
+}
