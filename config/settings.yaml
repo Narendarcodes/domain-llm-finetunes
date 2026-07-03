@@ -1,0 +1,199 @@
+# AutoScientist Challenge — Telugu Dataset Intelligence Pipeline
+# Configuration File
+
+project:
+  name: "telugu-autoscientist"
+  language: "te"
+  language_name: "Telugu"
+  category: "Language"
+  deadline: "2026-07-05"
+
+paths:
+  base: "c:/Users/golla/Documents/Projects/adaptionlab hackathon"
+  datasets: "datasets"
+  metadata: "metadata"
+  reports: "reports"
+  cleaned: "cleaned"
+  segments: "segments"
+  logs: "logs"
+  src: "src"
+
+# Credit Budget (conservative)
+credits:
+  total: 1100
+  pilot: 20           # 2K rows × 1 credit/100 rows
+  telugu_segments: 800 # 4 × 20K rows = 80K rows = 800 credits  
+  marketing: 80        # 8K rows
+  buffer: 200          # retries + iteration
+
+# Target schema for all data
+schema:
+  fields:
+    - instruction
+    - input
+    - output
+    - source
+    - license
+    - task
+    - language
+
+# Segment Plan (each ≤ 20K rows)
+segments:
+  pilot:
+    name: "pilot_qa"
+    size: 2000
+    task: "qa"
+    description: "Pilot QA batch for validation"
+    
+  segment_a:
+    name: "general_instruction"
+    size: 20000
+    task: "instruction_following"
+    description: "Translated high-quality English instructions"
+    
+  segment_b:
+    name: "qa_knowledge"
+    size: 20000
+    task: "question_answering"
+    description: "QA from Wikipedia + TyDiQA + IndicQA"
+    
+  segment_c:
+    name: "reasoning_conversation"
+    size: 20000
+    task: "reasoning"
+    description: "Reasoning chains + conversational dialogues"
+    
+  segment_d:
+    name: "summarization_translation"
+    size: 20000
+    task: "summarization"
+    description: "TeSum + translation pairs"
+
+# Marketing Insurance Track
+marketing:
+  target_size: 8000
+  tasks:
+    - campaign_analytics
+    - ab_testing
+    - budget_optimization
+    - data_insights
+    - unanswerable_abstain
+
+# Telugu Dataset Sources Registry
+datasets:
+  tydiqa_telugu:
+    name: "TyDi QA (Telugu)"
+    hf_id: "google-research-datasets/tydiqa"
+    subset: "secondary_task"
+    language_filter: "telugu"
+    license: "Apache-2.0"
+    estimated_size: 5563
+    instruction_ready: true
+    quality: 9
+    task: "question_answering"
+    priority: 1
+    
+  indicqa:
+    name: "IndicQA (Telugu)"
+    hf_id: "ai4bharat/IndicQA"
+    language_filter: "te"
+    license: "CC-BY-NC-SA-4.0"
+    estimated_size: 1000
+    instruction_ready: true
+    quality: 8
+    task: "question_answering"
+    priority: 2
+    
+  telugu_alpaca_cleaned:
+    name: "Telugu Alpaca Cleaned"
+    hf_id: "Telugu-LLM-Labs/telugu_alpaca_yahma_cleaned_filtered_romanized"
+    license: "CC-BY-4.0"
+    estimated_size: 28910
+    instruction_ready: true
+    quality: 8
+    task: "instruction_following"
+    priority: 1
+    
+  aya_telugu_news:
+    name: "Aya Telugu News Articles"
+    hf_id: "SuryaKrishna02/aya-telugu-news-articles"
+    license: "Apache-2.0"
+    estimated_size: 15000
+    instruction_ready: true
+    quality: 9
+    task: "question_answering"
+    priority: 1
+    
+  aya_telugu_poems:
+    name: "Aya Telugu Poems"
+    hf_id: "SuryaKrishna02/aya-telugu-poems"
+    license: "Apache-2.0"
+    estimated_size: 5115
+    instruction_ready: true
+    quality: 9
+    task: "question_answering"
+    priority: 1
+    
+  dolci_sft:
+    name: "Dolci SFT Telugu"
+    hf_id: "salmankhanpm/dolci-instruct-sft-no-tools-telugu"
+    config: "10k"
+    license: "Apache-2.0"
+    estimated_size: 9103
+    instruction_ready: true
+    quality: 8
+    task: "instruction_following"
+    priority: 1
+    
+  telugu_summarization:
+    name: "Telugu News Summarization"
+    hf_id: "rohithbojja/telugu_news_summarization"
+    license: "MIT"
+    estimated_size: 5000
+    instruction_ready: false
+    quality: 8
+    task: "summarization"
+    priority: 2
+    
+  samanantar:
+    name: "Samanantar EN-TE"
+    hf_id: "ai4bharat/samanantar"
+    language_filter: "te"
+    license: "CC-0"
+    estimated_size: 5000  # we'll sample 5K from millions
+    instruction_ready: false
+    quality: 7
+    task: "translation"
+    priority: 3
+
+  flores_telugu:
+    name: "FLORES-101 Telugu"
+    hf_id: "facebook/flores"
+    language_filter: "tel"
+    license: "CC-BY-SA-4.0"
+    estimated_size: 3000
+    instruction_ready: false
+    quality: 9
+    task: "translation"
+    priority: 3
+
+  alpaca_translated:
+    name: "Alpaca (Translated to Telugu)"
+    hf_id: "tatsu-lab/alpaca"
+    license: "CC-BY-NC-4.0"
+    estimated_size: 15000
+    instruction_ready: true
+    quality: 7
+    task: "instruction_following"
+    priority: 1
+
+  dolly_translated:
+    name: "Dolly 15K (Translated to Telugu)"
+    hf_id: "databricks/databricks-dolly-15k"
+    license: "CC-BY-SA-3.0"
+    estimated_size: 5000
+    instruction_ready: true
+    quality: 8
+    task: "instruction_following"
+    priority: 2
+
