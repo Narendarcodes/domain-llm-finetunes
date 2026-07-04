@@ -1,0 +1,139 @@
+{
+  "SuryaKrishna02/aya-telugu-news-articles": {
+    "num_rows": 467090,
+    "columns": [
+      "inputs",
+      "targets",
+      "template_id",
+      "template_lang"
+    ],
+    "splits": [
+      "train"
+    ],
+    "sample": {
+      "inputs": "కింది న్యూస్ కథనానికి టైటిల్ ను వ్రాయండి:\nదేశంలో కరోనా మళ్లీ విజృంభిస్తోంది. పండుగ సీజన్ తర్వాత మొదటిసారిగా భారీగా పాజిటివ్ కేసులు నమోదయ్యాయి. గడిచిన రెండు రోజులుగా కరోనా పాజిటివ్ కేసుల్లో తగ్గుదల కనిపించినప్పటికీ.థర్డ్ వేవ్ మొదలైనప్పటినుంచి మొదటిసారి దేశంలో రోజు వారీ పాజిటివ్ కేసుల సంఖ్య 3లక్షలు దాటింది. దేశంలో 24గంటల్లో 3,17,532 పాజిటివ్ కేసులు రికార్డయ్యాయి. 491 మరణాలు నమోదైనట్టు కేంద్ర ఆరోగ్య శాఖ కరోనా బులెటిన్ లో తెలిపింది.ఇండియాలో జనవరి 19 నాటికి 19,24,051 కరోనా యాక్టివ్ కేసులున్నాయి. యాక్...",
+      "targets": "ఇచ్చిన న్యూస్ కథనానికి సరిపోయే హెడ్లైన్ 'మొదటిసారిగా భారీగా పాజిటివ్ కేసులు'.",
+      "template_id": 2,
+      "template_lang": "['tel']"
+    }
+  },
+  "SuryaKrishna02/aya-telugu-poems": {
+    "num_rows": 5115,
+    "columns": [
+      "inputs",
+      "targets",
+      "template_id",
+      "template_lang"
+    ],
+    "splits": [
+      "train"
+    ],
+    "sample": {
+      "inputs": "క్రింద ఇచ్చిన శ్రీ కాళహస్తీశ్వర శతకంలోని పద్యానికి అర్ధం ఇవ్వండి:\nఏ వేదంబు పఠించెలూత? భుజగంబే శాస్త్రముల్చూచె, దా\nనే విద్యాభ్యసనం బొనర్చెగరి, చెంచేమంత్ర మూహించె, బో\nధావిర్భావని దానముల్ చదువులయ్యా? కావు, మీ పాద సం\nసేవాసక్తియె కాక జంతుతతికిన్ శ్రీకాళహస్తీశ్వరా!!",
+      "targets": "ఇచ్చిన శ్రీ కాళహస్తీశ్వర శతకంలోని పద్యానికి అర్ధం:\nదైవ పాదసేవను మించిన పరమోత్కృష్ట భక్తి మరేమీ ఉండదని చెప్పిన భక్తినీతి పద్యమిది. సాలెపురుగు, ఏనుగు, పాముతో పాటు బోయవానికి సైతం మోక్షసిద్ధి ఎలా కలిగింది? వేదాలు, శాస్త్రాలు, విద్యాభ్యాసం, మంత్రాలు వంటి వాటన్నింటికంటే విలువైంది కాళహస్తీశ్వరుని పాదసేవ. ఆ భాగ్యాన్ని నాకూ కలిగించుము స్వామీ!",
+      "template_id": 5,
+      "template_lang": "['tel']"
+    }
+  },
+  "rohithbojja/telugu_news_summarization": {
+    "num_rows": 16295,
+    "columns": [
+      "id",
+      "url",
+      "title",
+      "text",
+      "summary"
+    ],
+    "splits": [
+      "train",
+      "test"
+    ],
+    "sample": {
+      "id": 6633,
+      "url": "https://www.prajasakti.com/WEBSECTION/National/page398/nandigamku-rakeshreddi",
+      "title": "వైఎస్సాఆర్  మూర్తికి  జన్మదిన సత్కారం",
+      "text": "సాంస్కృతిక పోషకుడు సౌజన్య శీలి వైఎస్సాఆర్ మూర్తి జన్మదిన సందర్భంగా ప్రముఖ సాంస్కృతిక సంస్థలు జీవిఆర్ ఆరాధన కల్చరల్ ఫౌండేషన్, కళారాజ్యం, శిఖరం ఆర్ట్స్ థియేటర్స్, వైజ్మెన్ క్లబ్ ఆఫ్ సికింద్రాబాద్, కళానిలయం ఆధ్వర్యంలో శ్రీత్యాగరాయ గానసభలో నేడు సత్కారం నిర్వహిస్తున్నాయి. ముఖ్య అతిధిగా తెలంగాణ ప్రముఖ సలహాదారు డా. కెవి రమణ హాజరుకాగా సమాచార హక్కు చట్టం కమిషనర్ పి. విజయబాబు సాహితీవేత్త డా. పోతుకూర్చి సాంబశివరావు తదితరులు పాల్గొంటారు.",
+      "summary": "సాంస్కృతిక పోషకుడు సౌజన్య శీలి వైఎస్సాఆర్ మూర్తి జన్మదిన సందర్భంగా ప్రముఖ సాంస్కృతిక సంస్థలు శ్రీత్యాగరాయ గానసభలో నేడు సత్కారం నిర్వహిస్తున్నాయి. ముఖ్య అతిధి తెలంగాణ ప్రముఖ సలహాదారు డా. కెవి రమణ మరియు తదితరులు పాల్గొన్నారు."
+    }
+  },
+  "nlpctx/telugu-qa-codemixed": {
+    "num_rows": 2091,
+    "columns": [
+      "doc_id",
+      "question_en",
+      "answer",
+      "level_0",
+      "level_1",
+      "level_2",
+      "level_3",
+      "level_4",
+      "level_5"
+    ],
+    "splits": [
+      "train"
+    ],
+    "sample": {
+      "doc_id": 0,
+      "question_en": " What is the procedure to file an FIR in Tamil Nadu?",
+      "answer": " Filing an FIR in Tamil Nadu:\nTo file an FIR, visit the nearest police station, provide details of the incident, and submit a written complaint. The police will register the complaint and provide a copy of the FIR.",
+      "level_0": "What is the procedure to file an FIR in Tamil Nadu?",
+      "level_1": "Tamil Nadu lo FIR file cheyadaniki procedure emiti?",
+      "level_2": "Tamil Nadu lo FIR apply cheyyadaniki steps emiti?",
+      "level_3": "Tamil Nadu lo FIR register cheyyadaniki process emiti?",
+      "level_4": "Tamil Nadu lo FIR file cheyadaniki procedure em?",
+      "level_5": "తమిళనాడు లో FIR దాఖలు చేయడానికి ప్రక్రియ ఏ"
+    }
+  },
+  "salmankhanpm/dolci-instruct-sft-no-tools-telugu": {
+    "num_rows": 9103,
+    "columns": [
+      "id",
+      "messages",
+      "source",
+      "messages_telugu",
+      "_idx"
+    ],
+    "splits": [
+      "train"
+    ],
+    "sample": {
+      "id": "6419",
+      "messages": [
+        {
+          "content": "What is the URL for the official website of the Pyramids of Giza?",
+          "role": "user"
+        },
+        {
+          "content": "The official website for the Pyramids of Giza is http://www.pyramids.org/",
+          "role": "assistant"
+        }
+      ],
+      "source": "allenai/olmo-3-instruct-sft-no-tools-final-tagged-topic-ade-keyword-filtered-no-wildchat-reasoning",
+      "messages_telugu": [
+        {
+          "content": "గీజా పిరమిడ్ల అధికారిక వెబ్‌సైట్ యొక్క URL ఏమిటి?",
+          "role": "user"
+        },
+        {
+          "content": "గీజాలోని పిరమిడ్లకు అధికారిక వెబ్సైట్ http://www.pyramids.org/",
+          "role": "assistant"
+        }
+      ],
+      "_idx": 2608
+    }
+  },
+  "pulipakav-1/translated-babylm-telugu": {
+    "num_rows": 11601896,
+    "columns": [
+      "text"
+    ],
+    "splits": [
+      "train",
+      "val",
+      "test"
+    ],
+    "sample": {
+      "text": "సరే, మీకు తెలుసు, ఈ రోజు ఒక పౌండ్, లేదా వంద పౌండ్లు, ఒక సంవత్సరం వ్యవధిలో వంద పౌండ్లు, లేదా రెండు, రెండు సంవత్సరాల వ్యవధిలో సమానం కాదు."
+    }
+  }
+}
