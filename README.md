@@ -272,4 +272,25 @@ Special thanks to:
 * The open-source AI community on Hugging Face and Kaggle.
 
 ---
+
+## 🏷️ Keywords & Search Topics
+
+`adaption-labs` • `autoscientist` • `hackindia-2026` • `hackathon-winner` • `llm` • `fine-tuning` • `peft` • `lora` • `llama-3` • `llama-4` • `marketing-analytics` • `legaltech` • `fintech` • `telugu-nlp` • `synthetic-data` • `reasoning-traces` • `data-centric-ai` • `ai-benchmarks`
+
+---
+
+## 📑 Citation
+
+```bibtex
+@software{golla2026autoscientist,
+  author       = {Golla Narendar},
+  title        = {Adaption AutoScientist Challenge: Winning Multichannel Campaign Optimizer and Domain-Specific LLMs},
+  year         = {2026},
+  publisher    = {GitHub},
+  howpublished = {\url{https://github.com/HackIndiaXYZ/adaption-autoscientist-challenge-50000-prize-pool-lonewolf}}
+}
+```
+
+---
 *Maintained by Golla Narendar — Team LoneWolf 🐺*
+
