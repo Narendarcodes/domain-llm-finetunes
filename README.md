@@ -137,32 +137,33 @@ graph TD
 
 ```
 .
-├── marketing/                                          # 🥈 2nd Place Winning Category
+├── marketing/                                          # 🥈 2nd Place Winning Category (70B)
 │   ├── marketing_analytics_bench.jsonl                 # Final 776-row verified benchmark
 │   ├── dataset-metadata.json                           # Kaggle / AutoScientist metadata
 │   ├── README.md                                       # Comprehensive dataset documentation
-│   └── adaption_llama_3_3_70b_instru_marketing_analytics_benc_c20f5fb9/
+│   └── model/                                          # PEFT LoRA adapter configs & model card
 │       ├── adapter_config.json                         # PEFT LoRA configuration
 │       ├── tokenizer.json / tokenizer_config.json      # Tokenizer configs
 │       ├── chat_template.jinja                         # Prompt template
 │       └── README.md                                   # Model card & benchmark evaluation
 │
-├── legal/                                              # Legal Category Submission
+├── legal/                                              # Legal Category Submission (109B MoE)
 │   ├── legal_breach_advisory_samples.jsonl             # Final 800-row IRAC benchmark
 │   ├── dataset-metadata.json / README.md               # Dataset cards
-│   └── adaption_llama_4_scout_17b_16_legal_breach_advisory_sa_0ded6a5c/
-│       └── [Adapter configs, tokenizer & model card]
+│   └── model/                                          # Adapter configs, tokenizer & model card
 │
-├── finance/                                            # Finance Category Submission
+├── finance/                                            # Finance Category Submission (109B MoE)
 │   ├── finqa_financial_reasoning.jsonl                 # Final 1,055-row SEC QA benchmark
 │   ├── dataset-metadata.json / README.md               # Dataset cards
-│   └── adaption_llama_4_scout_17b_16_finqa_financial_reasonin_4fa65b4d/
-│       └── [Adapter configs, tokenizer & model card]
+│   └── model/                                          # Adapter configs, tokenizer & model card
 │
-├── adaption-language-category-final-decided-submission/# Language (Telugu) Submission
+├── language/                                           # Language (Telugu) Submission (120B)
 │   ├── Telugu-MultiTask-Instruct-77K.jsonl             # 77K multi-task dataset
-│   └── adaption_gpt_oss_120b_all_combined_general_a9910567/
-│       └── [Adapter configs, tokenizer & model card]
+│   ├── dataset-metadata.json / README.md               # Dataset cards
+│   └── model/                                          # Adapter configs, tokenizer & model card
+│
+├── assets/                                             # High-resolution Kaggle cover banners
+│   └── kaggle_banners/                                 # [marketing, legal, finance, telugu]
 │
 ├── src/                                                # Full Data Generation & Training Pipeline
 │   ├── build_marketing_dataset.py                      # Synthetic marketing generator
