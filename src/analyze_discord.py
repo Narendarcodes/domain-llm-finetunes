@@ -9,6 +9,17 @@ sys.stdout.reconfigure(encoding='utf-8')
 DISCORD_DIR = r"c:\Users\golla\Documents\Projects\adaptionlab hackathon\docs\discord server on hackathon"
 
 
+def extract_channel_name(filename):
+    """Extract channel name from old and new DiscordChatExporter filenames."""
+    if "--" in filename:
+        # old: discord-adaption--💬︱general-2026-06-27T09-59-37.html
+        return filename.split("--")[1].split("-2026")[0]
+    # new: adaption - Adaption - 💬︱general [151...] (after 2026-06-27).html
+    base = re.sub(r"\.html$", "", filename)
+    base = re.sub(r"\s*\[\d+\]\s*(?:\(after.*\))?$", "", base)
+    return base.split(" - ")[-1].strip()
+
+
 keywords = [
     "learning rate", "lr", "epoch", "scheduler", "optimizer", "overfit", "forgetting", "underfit", "steps",
     "rank", "lora", "alpha", "layer", "q_proj", "v_proj", "linear",
@@ -30,7 +41,7 @@ for filename in os.listdir(DISCORD_DIR):
         continue
     
     filepath = os.path.join(DISCORD_DIR, filename)
-    channel_name = filename.split("--")[1].split("-2026")[0] if "--" in filename else filename
+    channel_name = extract_channel_name(filename)
     
     print(f"Parsing channel: {channel_name}...")
     with open(filepath, "r", encoding="utf-8") as f:
