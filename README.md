@@ -45,7 +45,7 @@ All datasets and model adapters have been open-sourced and verified on Hugging F
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
 | **Marketing 🥈** *(2nd Place)* | `adaption-multichannel-campaign-optimizer-70b` | **70B** | LLaMA 3.3 70B Instruct | **83.0%** | [Model Card](https://huggingface.co/narendarcodes/adaption-multichannel-campaign-optimizer-70b) | [Dataset Card](https://huggingface.co/datasets/narendarcodes/adaption-multichannel-campaign-optimizer-dataset) | [Kaggle](https://www.kaggle.com/datasets/gollanarendar/adaption-multichannel-campaign-optimizer-dataset) | [Post](https://www.linkedin.com/posts/golla-narendar_ai-marketingtech-machinelearning-ugcPost-7479925304757739520-Aqfu/) |
 | **Legal** | `adaption-contract-clause-analyzer-109b` | **109B MoE** | LLaMA 4 Scout 17B (16E) | **81.0%** | [Model Card](https://huggingface.co/narendarcodes/adaption-contract-clause-analyzer-109b) | [Dataset Card](https://huggingface.co/datasets/narendarcodes/adaption-contract-clause-analyzer-dataset) | [Kaggle](https://www.kaggle.com/datasets/gollanarendar/adaption-contract-clause-analyzer-dataset) | [Post](https://www.linkedin.com/posts/golla-narendar_ai-legaltech-nlp-ugcPost-7479926083413368832-m4lQ/) |
-| **Finance** | `adaption-sec-financial-arithmetic-109b` | **109B MoE** | LLaMA 4 Scout 17B (16E) | **58.0%** | [Model Card](https://huggingface.co/narendarcodes/adaption-sec-financial-arithmetic-109b) | [Dataset Card](https://huggingface.co/datasets/narendarcodes/adaption-sec-financial-arithmetic-dataset) | [Kaggle](https://www.kaggle.com/datasets/gollanarendar/adaption-sec-financial-arithmetic-dataset) | [Post](https://www.linkedin.com/posts/golla-narendar_ai-fintech-dataanalytics-share-7479926701200924672-hYu1/) |
+| **Finance** | `adaption-sec-financial-arithmetic-109b` | **109B MoE** | LLaMA 4 Scout 17B (16E) | **56.0%** | [Model Card](https://huggingface.co/narendarcodes/adaption-sec-financial-arithmetic-109b) | [Dataset Card](https://huggingface.co/datasets/narendarcodes/adaption-sec-financial-arithmetic-dataset) | [Kaggle](https://www.kaggle.com/datasets/gollanarendar/adaption-sec-financial-arithmetic-dataset) | [Post](https://www.linkedin.com/posts/golla-narendar_ai-fintech-dataanalytics-share-7479926701200924672-hYu1/) |
 | **Language (Telugu)** | `adaption-gpt-oss-120b-telugu-instruct` | **120B** | GPT-OSS 120B BF16 | **66.0%** | [Model Card](https://huggingface.co/narendarcodes/adaption-gpt-oss-120b-telugu-instruct) | [Dataset Card](https://huggingface.co/datasets/narendarcodes/Telugu-MultiTask-Instruct-77K) | [Kaggle](https://www.kaggle.com/datasets/gollanarendar/telugu-multitask-instruct-77k) | [Post](https://www.linkedin.com/posts/golla-narendar_ai-telugu-lowresourcenlp-ugcPost-7479927366035652608-ukWG/) |
 
 ---
@@ -120,7 +120,7 @@ graph TD
 * **Base Architecture:** `meta-llama/Llama-4-Scout-17B-16E-Instruct` (109B MoE)
 * **Training Setup:** LoRA (Rank 16, Alpha 32, Dropout 0.1) trained with gold arithmetic programs.
 * **Quality Score:** Consistent Grade B (8.9) with 100% mathematical syntax verification.
-* **Evaluation Result:** **58.0% Win Rate** vs Base Model on SEC filing calculations.
+* **Evaluation Result:** **56.0% Win Rate** vs Base Model on SEC filing calculations.
 * **Dataset Size:** 1,055 rows derived from real SEC 10-K and 10-Q corporate filings.
 
 ### 4. 🇮🇳 Language: Telugu MultiTask Instruct (120B)
