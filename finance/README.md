@@ -57,7 +57,7 @@ This dataset trains a model to **extract numbers from SEC filing tables and exec
 
 ## Associated Model
 
-[narendarcodes/adaption-sec-financial-arithmetic-109b](https://huggingface.co/narendarcodes/adaption-sec-financial-arithmetic-109b) — 58% win rate vs. base (dataset), 61% (held-out)
+[narendarcodes/adaption-sec-financial-arithmetic-109b](https://huggingface.co/narendarcodes/adaption-sec-financial-arithmetic-109b) — 56% win rate vs. base (dataset), 61% (held-out)
 
 
 ## Provenance
