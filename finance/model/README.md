@@ -108,7 +108,7 @@ The model was adapted using the automated training features of the Adaption Labs
 
 | Evaluation Set | Base Model | Adapted Model | Winner |
 |:---|:---|:---|:---|
-| On Your Dataset | 44% | **58%** | ✅ Adapted |
+| On Your Dataset | 44% | **56%** | ✅ Adapted |
 | Across Category (Held-out) | 40% | **61%** | ✅ Adapted |
 
 ## How to Use
